@@ -1,0 +1,871 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q6",
+  "question_prompt": "Where do you look? Select all that apply.",
+  "type": "multi",
+  "note": "Every respondent saw this question. The results count only the respondents who review a candidate's online presence at least rarely (Q5 other than \"Never\"), as the article does. respondents.json keeps every answer.",
+  "overall": {
+    "base": {
+      "n": 280
+    },
+    "cells": [
+      {
+        "answer": "LinkedIn activity",
+        "count": 138,
+        "pct": 49.3
+      },
+      {
+        "answer": "X or Threads",
+        "count": 65,
+        "pct": 23.2
+      },
+      {
+        "answer": "Facebook",
+        "count": 179,
+        "pct": 63.9
+      },
+      {
+        "answer": "Instagram",
+        "count": 133,
+        "pct": 47.5
+      },
+      {
+        "answer": "TikTok",
+        "count": 101,
+        "pct": 36.1
+      },
+      {
+        "answer": "Reddit",
+        "count": 35,
+        "pct": 12.5
+      },
+      {
+        "answer": "A general web search",
+        "count": 85,
+        "pct": 30.4
+      },
+      {
+        "answer": "A third-party or AI background screening tool",
+        "count": 51,
+        "pct": 18.2
+      },
+      {
+        "answer": "Other (please specify)",
+        "count": 5,
+        "pct": 1.8
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 140
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 78,
+            "pct": 55.7
+          },
+          {
+            "answer": "X or Threads",
+            "count": 25,
+            "pct": 17.9
+          },
+          {
+            "answer": "Facebook",
+            "count": 90,
+            "pct": 64.3
+          },
+          {
+            "answer": "Instagram",
+            "count": 61,
+            "pct": 43.6
+          },
+          {
+            "answer": "TikTok",
+            "count": 43,
+            "pct": 30.7
+          },
+          {
+            "answer": "Reddit",
+            "count": 15,
+            "pct": 10.7
+          },
+          {
+            "answer": "A general web search",
+            "count": 54,
+            "pct": 38.6
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 21,
+            "pct": 15
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 2.9
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 137
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 60,
+            "pct": 43.8
+          },
+          {
+            "answer": "X or Threads",
+            "count": 40,
+            "pct": 29.2
+          },
+          {
+            "answer": "Facebook",
+            "count": 87,
+            "pct": 63.5
+          },
+          {
+            "answer": "Instagram",
+            "count": 70,
+            "pct": 51.1
+          },
+          {
+            "answer": "TikTok",
+            "count": 57,
+            "pct": 41.6
+          },
+          {
+            "answer": "Reddit",
+            "count": 20,
+            "pct": 14.6
+          },
+          {
+            "answer": "A general web search",
+            "count": 30,
+            "pct": 21.9
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 30,
+            "pct": 21.9
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 0.7
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 43
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 18,
+            "pct": 41.9
+          },
+          {
+            "answer": "X or Threads",
+            "count": 9,
+            "pct": 20.9
+          },
+          {
+            "answer": "Facebook",
+            "count": 20,
+            "pct": 46.5
+          },
+          {
+            "answer": "Instagram",
+            "count": 27,
+            "pct": 62.8
+          },
+          {
+            "answer": "TikTok",
+            "count": 21,
+            "pct": 48.8
+          },
+          {
+            "answer": "Reddit",
+            "count": 6,
+            "pct": 14
+          },
+          {
+            "answer": "A general web search",
+            "count": 14,
+            "pct": 32.6
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 6,
+            "pct": 14
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 2.3
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 106
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 55,
+            "pct": 51.9
+          },
+          {
+            "answer": "X or Threads",
+            "count": 36,
+            "pct": 34
+          },
+          {
+            "answer": "Facebook",
+            "count": 69,
+            "pct": 65.1
+          },
+          {
+            "answer": "Instagram",
+            "count": 52,
+            "pct": 49.1
+          },
+          {
+            "answer": "TikTok",
+            "count": 44,
+            "pct": 41.5
+          },
+          {
+            "answer": "Reddit",
+            "count": 13,
+            "pct": 12.3
+          },
+          {
+            "answer": "A general web search",
+            "count": 32,
+            "pct": 30.2
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 25,
+            "pct": 23.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 0.9
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 103
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 53,
+            "pct": 51.5
+          },
+          {
+            "answer": "X or Threads",
+            "count": 15,
+            "pct": 14.6
+          },
+          {
+            "answer": "Facebook",
+            "count": 68,
+            "pct": 66
+          },
+          {
+            "answer": "Instagram",
+            "count": 40,
+            "pct": 38.8
+          },
+          {
+            "answer": "TikTok",
+            "count": 28,
+            "pct": 27.2
+          },
+          {
+            "answer": "Reddit",
+            "count": 13,
+            "pct": 12.6
+          },
+          {
+            "answer": "A general web search",
+            "count": 35,
+            "pct": 34
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 17,
+            "pct": 16.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 1.9
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 25
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 12,
+            "pct": 48
+          },
+          {
+            "answer": "X or Threads",
+            "count": 5,
+            "pct": 20
+          },
+          {
+            "answer": "Facebook",
+            "count": 20,
+            "pct": 80
+          },
+          {
+            "answer": "Instagram",
+            "count": 12,
+            "pct": 48
+          },
+          {
+            "answer": "TikTok",
+            "count": 7,
+            "pct": 28
+          },
+          {
+            "answer": "Reddit",
+            "count": 3,
+            "pct": 12
+          },
+          {
+            "answer": "A general web search",
+            "count": 3,
+            "pct": 12
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 3,
+            "pct": 12
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 4
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 41
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 25,
+            "pct": 61
+          },
+          {
+            "answer": "X or Threads",
+            "count": 11,
+            "pct": 26.8
+          },
+          {
+            "answer": "Facebook",
+            "count": 29,
+            "pct": 70.7
+          },
+          {
+            "answer": "Instagram",
+            "count": 23,
+            "pct": 56.1
+          },
+          {
+            "answer": "TikTok",
+            "count": 14,
+            "pct": 34.1
+          },
+          {
+            "answer": "Reddit",
+            "count": 6,
+            "pct": 14.6
+          },
+          {
+            "answer": "A general web search",
+            "count": 15,
+            "pct": 36.6
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 9,
+            "pct": 22
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 13,
+            "pct": 76.5
+          },
+          {
+            "answer": "X or Threads",
+            "count": 2,
+            "pct": 11.8
+          },
+          {
+            "answer": "Facebook",
+            "count": 9,
+            "pct": 52.9
+          },
+          {
+            "answer": "Instagram",
+            "count": 4,
+            "pct": 23.5
+          },
+          {
+            "answer": "TikTok",
+            "count": 2,
+            "pct": 11.8
+          },
+          {
+            "answer": "Reddit",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "A general web search",
+            "count": 7,
+            "pct": 41.2
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 5,
+            "pct": 29.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 11
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 9,
+            "pct": 81.8
+          },
+          {
+            "answer": "X or Threads",
+            "count": 3,
+            "pct": 27.3
+          },
+          {
+            "answer": "Facebook",
+            "count": 6,
+            "pct": 54.5
+          },
+          {
+            "answer": "Instagram",
+            "count": 4,
+            "pct": 36.4
+          },
+          {
+            "answer": "TikTok",
+            "count": 2,
+            "pct": 18.2
+          },
+          {
+            "answer": "Reddit",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "A general web search",
+            "count": 2,
+            "pct": 18.2
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 86
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 46,
+            "pct": 53.5
+          },
+          {
+            "answer": "X or Threads",
+            "count": 26,
+            "pct": 30.2
+          },
+          {
+            "answer": "Facebook",
+            "count": 64,
+            "pct": 74.4
+          },
+          {
+            "answer": "Instagram",
+            "count": 45,
+            "pct": 52.3
+          },
+          {
+            "answer": "TikTok",
+            "count": 36,
+            "pct": 41.9
+          },
+          {
+            "answer": "Reddit",
+            "count": 11,
+            "pct": 12.8
+          },
+          {
+            "answer": "A general web search",
+            "count": 25,
+            "pct": 29.1
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 13,
+            "pct": 15.1
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1.2
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 1
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 121
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 44,
+            "pct": 36.4
+          },
+          {
+            "answer": "X or Threads",
+            "count": 23,
+            "pct": 19
+          },
+          {
+            "answer": "Facebook",
+            "count": 69,
+            "pct": 57
+          },
+          {
+            "answer": "Instagram",
+            "count": 55,
+            "pct": 45.5
+          },
+          {
+            "answer": "TikTok",
+            "count": 46,
+            "pct": 38
+          },
+          {
+            "answer": "Reddit",
+            "count": 17,
+            "pct": 14
+          },
+          {
+            "answer": "A general web search",
+            "count": 35,
+            "pct": 28.9
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 24,
+            "pct": 19.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 3.3
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 70
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 36,
+            "pct": 51.4
+          },
+          {
+            "answer": "X or Threads",
+            "count": 18,
+            "pct": 25.7
+          },
+          {
+            "answer": "Facebook",
+            "count": 51,
+            "pct": 72.9
+          },
+          {
+            "answer": "Instagram",
+            "count": 32,
+            "pct": 45.7
+          },
+          {
+            "answer": "TikTok",
+            "count": 27,
+            "pct": 38.6
+          },
+          {
+            "answer": "Reddit",
+            "count": 8,
+            "pct": 11.4
+          },
+          {
+            "answer": "A general web search",
+            "count": 21,
+            "pct": 30
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 16,
+            "pct": 22.9
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 54
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 27,
+            "pct": 50
+          },
+          {
+            "answer": "X or Threads",
+            "count": 6,
+            "pct": 11.1
+          },
+          {
+            "answer": "Facebook",
+            "count": 33,
+            "pct": 61.1
+          },
+          {
+            "answer": "Instagram",
+            "count": 26,
+            "pct": 48.1
+          },
+          {
+            "answer": "TikTok",
+            "count": 19,
+            "pct": 35.2
+          },
+          {
+            "answer": "Reddit",
+            "count": 7,
+            "pct": 13
+          },
+          {
+            "answer": "A general web search",
+            "count": 14,
+            "pct": 25.9
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 8,
+            "pct": 14.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1.9
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 103
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 52,
+            "pct": 50.5
+          },
+          {
+            "answer": "X or Threads",
+            "count": 30,
+            "pct": 29.1
+          },
+          {
+            "answer": "Facebook",
+            "count": 66,
+            "pct": 64.1
+          },
+          {
+            "answer": "Instagram",
+            "count": 54,
+            "pct": 52.4
+          },
+          {
+            "answer": "TikTok",
+            "count": 42,
+            "pct": 40.8
+          },
+          {
+            "answer": "Reddit",
+            "count": 9,
+            "pct": 8.7
+          },
+          {
+            "answer": "A general web search",
+            "count": 28,
+            "pct": 27.2
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 15,
+            "pct": 14.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "LinkedIn activity",
+            "count": 23,
+            "pct": 46
+          },
+          {
+            "answer": "X or Threads",
+            "count": 11,
+            "pct": 22
+          },
+          {
+            "answer": "Facebook",
+            "count": 27,
+            "pct": 54
+          },
+          {
+            "answer": "Instagram",
+            "count": 19,
+            "pct": 38
+          },
+          {
+            "answer": "TikTok",
+            "count": 12,
+            "pct": 24
+          },
+          {
+            "answer": "Reddit",
+            "count": 11,
+            "pct": 22
+          },
+          {
+            "answer": "A general web search",
+            "count": 21,
+            "pct": 42
+          },
+          {
+            "answer": "A third-party or AI background screening tool",
+            "count": 12,
+            "pct": 24
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 3,
+            "pct": 6
+          }
+        ]
+      }
+    ]
+  }
+}

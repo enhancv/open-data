@@ -1,0 +1,470 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q12",
+  "question_prompt": "How do you usually view political campaign or advocacy experience on a resume?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 317
+    },
+    "cells": [
+      {
+        "answer": "As a positive",
+        "count": 56,
+        "pct": 17.7
+      },
+      {
+        "answer": "As neutral, judged on skills and results",
+        "count": 187,
+        "pct": 59
+      },
+      {
+        "answer": "As a negative",
+        "count": 19,
+        "pct": 6
+      },
+      {
+        "answer": "It depends on the cause or organization",
+        "count": 55,
+        "pct": 17.4
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 30,
+            "pct": 18.3
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 93,
+            "pct": 56.7
+          },
+          {
+            "answer": "As a negative",
+            "count": 5,
+            "pct": 3
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 36,
+            "pct": 22
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 26,
+            "pct": 17.3
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 92,
+            "pct": 61.3
+          },
+          {
+            "answer": "As a negative",
+            "count": 14,
+            "pct": 9.3
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 18,
+            "pct": 12
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 7,
+            "pct": 14.9
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 26,
+            "pct": 55.3
+          },
+          {
+            "answer": "As a negative",
+            "count": 3,
+            "pct": 6.4
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 11,
+            "pct": 23.4
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 24,
+            "pct": 21.6
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 67,
+            "pct": 60.4
+          },
+          {
+            "answer": "As a negative",
+            "count": 9,
+            "pct": 8.1
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 11,
+            "pct": 9.9
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 21,
+            "pct": 17.2
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 75,
+            "pct": 61.5
+          },
+          {
+            "answer": "As a negative",
+            "count": 4,
+            "pct": 3.3
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 22,
+            "pct": 18
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 4,
+            "pct": 11.8
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 17,
+            "pct": 50
+          },
+          {
+            "answer": "As a negative",
+            "count": 3,
+            "pct": 8.8
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 10,
+            "pct": 29.4
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 9,
+            "pct": 18.8
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 27,
+            "pct": 56.3
+          },
+          {
+            "answer": "As a negative",
+            "count": 2,
+            "pct": 4.2
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 10,
+            "pct": 20.8
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 13,
+            "pct": 76.5
+          },
+          {
+            "answer": "As a negative",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 3,
+            "pct": 17.6
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 10,
+            "pct": 83.3
+          },
+          {
+            "answer": "As a negative",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 16,
+            "pct": 17.6
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 58,
+            "pct": 63.7
+          },
+          {
+            "answer": "As a negative",
+            "count": 3,
+            "pct": 3.3
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 14,
+            "pct": 15.4
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 28,
+            "pct": 19.7
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 76,
+            "pct": 53.5
+          },
+          {
+            "answer": "As a negative",
+            "count": 14,
+            "pct": 9.9
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 24,
+            "pct": 16.9
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 16,
+            "pct": 20.5
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 42,
+            "pct": 53.8
+          },
+          {
+            "answer": "As a negative",
+            "count": 6,
+            "pct": 7.7
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 14,
+            "pct": 17.9
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 8,
+            "pct": 14.3
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 37,
+            "pct": 66.1
+          },
+          {
+            "answer": "As a negative",
+            "count": 4,
+            "pct": 7.1
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 7,
+            "pct": 12.5
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 25,
+            "pct": 21
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 72,
+            "pct": 60.5
+          },
+          {
+            "answer": "As a negative",
+            "count": 5,
+            "pct": 4.2
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 17,
+            "pct": 14.3
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "As a positive",
+            "count": 6,
+            "pct": 10
+          },
+          {
+            "answer": "As neutral, judged on skills and results",
+            "count": 34,
+            "pct": 56.7
+          },
+          {
+            "answer": "As a negative",
+            "count": 4,
+            "pct": 6.7
+          },
+          {
+            "answer": "It depends on the cause or organization",
+            "count": 16,
+            "pct": 26.7
+          }
+        ]
+      }
+    ]
+  }
+}

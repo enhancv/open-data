@@ -1,0 +1,491 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q4",
+  "question_prompt": "Have you felt your political views, affiliations or social media activity hurt your chances in a job application or interview?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "Yes, definitely",
+        "count": 61,
+        "pct": 8.3
+      },
+      {
+        "answer": "Yes, I suspect so",
+        "count": 90,
+        "pct": 12.2
+      },
+      {
+        "answer": "No",
+        "count": 486,
+        "pct": 65.9
+      },
+      {
+        "answer": "Not sure",
+        "count": 101,
+        "pct": 13.7
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 33,
+            "pct": 8.5
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 40,
+            "pct": 10.3
+          },
+          {
+            "answer": "No",
+            "count": 260,
+            "pct": 66.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 57,
+            "pct": 14.6
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 28,
+            "pct": 8
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 50,
+            "pct": 14.4
+          },
+          {
+            "answer": "No",
+            "count": 226,
+            "pct": 64.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 44,
+            "pct": 12.6
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 7,
+            "pct": 7.9
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 7,
+            "pct": 7.9
+          },
+          {
+            "answer": "No",
+            "count": 64,
+            "pct": 71.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 11,
+            "pct": 12.4
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 31,
+            "pct": 12
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 38,
+            "pct": 14.7
+          },
+          {
+            "answer": "No",
+            "count": 155,
+            "pct": 60.1
+          },
+          {
+            "answer": "Not sure",
+            "count": 34,
+            "pct": 13.2
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 16,
+            "pct": 5.9
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 33,
+            "pct": 12.2
+          },
+          {
+            "answer": "No",
+            "count": 184,
+            "pct": 67.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 38,
+            "pct": 14
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 7,
+            "pct": 5.8
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 12,
+            "pct": 10
+          },
+          {
+            "answer": "No",
+            "count": 83,
+            "pct": 69.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 18,
+            "pct": 15
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 18,
+            "pct": 9.1
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 27,
+            "pct": 13.6
+          },
+          {
+            "answer": "No",
+            "count": 130,
+            "pct": 65.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 23,
+            "pct": 11.6
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 17,
+            "pct": 18.7
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 18,
+            "pct": 19.8
+          },
+          {
+            "answer": "No",
+            "count": 50,
+            "pct": 54.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 6.6
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 4,
+            "pct": 8
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 6,
+            "pct": 12
+          },
+          {
+            "answer": "No",
+            "count": 33,
+            "pct": 66
+          },
+          {
+            "answer": "Not sure",
+            "count": 7,
+            "pct": 14
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 14,
+            "pct": 5.7
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 24,
+            "pct": 9.8
+          },
+          {
+            "answer": "No",
+            "count": 171,
+            "pct": 69.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 37,
+            "pct": 15
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "No",
+            "count": 9,
+            "pct": 75
+          },
+          {
+            "answer": "Not sure",
+            "count": 2,
+            "pct": 16.7
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 8,
+            "pct": 5.7
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 14,
+            "pct": 9.9
+          },
+          {
+            "answer": "No",
+            "count": 93,
+            "pct": 66
+          },
+          {
+            "answer": "Not sure",
+            "count": 26,
+            "pct": 18.4
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 8,
+            "pct": 6.2
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 13,
+            "pct": 10.1
+          },
+          {
+            "answer": "No",
+            "count": 91,
+            "pct": 70.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 17,
+            "pct": 13.2
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 13,
+            "pct": 10.3
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 15,
+            "pct": 11.9
+          },
+          {
+            "answer": "No",
+            "count": 84,
+            "pct": 66.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 14,
+            "pct": 11.1
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 23,
+            "pct": 7.8
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 40,
+            "pct": 13.6
+          },
+          {
+            "answer": "No",
+            "count": 194,
+            "pct": 66
+          },
+          {
+            "answer": "Not sure",
+            "count": 37,
+            "pct": 12.6
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "Yes, definitely",
+            "count": 12,
+            "pct": 6.8
+          },
+          {
+            "answer": "Yes, I suspect so",
+            "count": 20,
+            "pct": 11.3
+          },
+          {
+            "answer": "No",
+            "count": 113,
+            "pct": 63.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 32,
+            "pct": 18.1
+          }
+        ]
+      }
+    ]
+  }
+}

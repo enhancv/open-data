@@ -1,0 +1,661 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q8",
+  "question_prompt": "Compared with others, do you think people with political views like yours are more or less likely to be hired at most companies?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "Much more likely",
+        "count": 43,
+        "pct": 5.8
+      },
+      {
+        "answer": "Somewhat more likely",
+        "count": 124,
+        "pct": 16.8
+      },
+      {
+        "answer": "No different",
+        "count": 287,
+        "pct": 38.9
+      },
+      {
+        "answer": "Somewhat less likely",
+        "count": 67,
+        "pct": 9.1
+      },
+      {
+        "answer": "Much less likely",
+        "count": 31,
+        "pct": 4.2
+      },
+      {
+        "answer": "Not sure",
+        "count": 186,
+        "pct": 25.2
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 22,
+            "pct": 5.6
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 60,
+            "pct": 15.4
+          },
+          {
+            "answer": "No different",
+            "count": 138,
+            "pct": 35.4
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 32,
+            "pct": 8.2
+          },
+          {
+            "answer": "Much less likely",
+            "count": 19,
+            "pct": 4.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 119,
+            "pct": 30.5
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 21,
+            "pct": 6
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 64,
+            "pct": 18.4
+          },
+          {
+            "answer": "No different",
+            "count": 149,
+            "pct": 42.8
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 35,
+            "pct": 10.1
+          },
+          {
+            "answer": "Much less likely",
+            "count": 12,
+            "pct": 3.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 67,
+            "pct": 19.3
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 2,
+            "pct": 2.2
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 15,
+            "pct": 16.9
+          },
+          {
+            "answer": "No different",
+            "count": 31,
+            "pct": 34.8
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 5,
+            "pct": 5.6
+          },
+          {
+            "answer": "Much less likely",
+            "count": 3,
+            "pct": 3.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 33,
+            "pct": 37.1
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 25,
+            "pct": 9.7
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 53,
+            "pct": 20.5
+          },
+          {
+            "answer": "No different",
+            "count": 97,
+            "pct": 37.6
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 17,
+            "pct": 6.6
+          },
+          {
+            "answer": "Much less likely",
+            "count": 9,
+            "pct": 3.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 57,
+            "pct": 22.1
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 11,
+            "pct": 4.1
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 34,
+            "pct": 12.5
+          },
+          {
+            "answer": "No different",
+            "count": 115,
+            "pct": 42.4
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 30,
+            "pct": 11.1
+          },
+          {
+            "answer": "Much less likely",
+            "count": 10,
+            "pct": 3.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 71,
+            "pct": 26.2
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 5,
+            "pct": 4.2
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 22,
+            "pct": 18.3
+          },
+          {
+            "answer": "No different",
+            "count": 44,
+            "pct": 36.7
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 15,
+            "pct": 12.5
+          },
+          {
+            "answer": "Much less likely",
+            "count": 9,
+            "pct": 7.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 25,
+            "pct": 20.8
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 19,
+            "pct": 9.6
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 41,
+            "pct": 20.7
+          },
+          {
+            "answer": "No different",
+            "count": 70,
+            "pct": 35.4
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 20,
+            "pct": 10.1
+          },
+          {
+            "answer": "Much less likely",
+            "count": 6,
+            "pct": 3
+          },
+          {
+            "answer": "Not sure",
+            "count": 42,
+            "pct": 21.2
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 8,
+            "pct": 8.8
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 30,
+            "pct": 33
+          },
+          {
+            "answer": "No different",
+            "count": 27,
+            "pct": 29.7
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 7,
+            "pct": 7.7
+          },
+          {
+            "answer": "Much less likely",
+            "count": 5,
+            "pct": 5.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 14,
+            "pct": 15.4
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 1,
+            "pct": 2
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 9,
+            "pct": 18
+          },
+          {
+            "answer": "No different",
+            "count": 22,
+            "pct": 44
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 4,
+            "pct": 8
+          },
+          {
+            "answer": "Much less likely",
+            "count": 2,
+            "pct": 4
+          },
+          {
+            "answer": "Not sure",
+            "count": 12,
+            "pct": 24
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 9,
+            "pct": 3.7
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 33,
+            "pct": 13.4
+          },
+          {
+            "answer": "No different",
+            "count": 101,
+            "pct": 41.1
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 30,
+            "pct": 12.2
+          },
+          {
+            "answer": "Much less likely",
+            "count": 12,
+            "pct": 4.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 61,
+            "pct": 24.8
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "No different",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "Much less likely",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 25
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 6,
+            "pct": 4.3
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 10,
+            "pct": 7.1
+          },
+          {
+            "answer": "No different",
+            "count": 61,
+            "pct": 43.3
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 4,
+            "pct": 2.8
+          },
+          {
+            "answer": "Much less likely",
+            "count": 6,
+            "pct": 4.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 54,
+            "pct": 38.3
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 4,
+            "pct": 3.1
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 19,
+            "pct": 14.7
+          },
+          {
+            "answer": "No different",
+            "count": 50,
+            "pct": 38.8
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 16,
+            "pct": 12.4
+          },
+          {
+            "answer": "Much less likely",
+            "count": 8,
+            "pct": 6.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 32,
+            "pct": 24.8
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 7,
+            "pct": 5.6
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 19,
+            "pct": 15.1
+          },
+          {
+            "answer": "No different",
+            "count": 49,
+            "pct": 38.9
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 13,
+            "pct": 10.3
+          },
+          {
+            "answer": "Much less likely",
+            "count": 6,
+            "pct": 4.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 32,
+            "pct": 25.4
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 19,
+            "pct": 6.5
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 49,
+            "pct": 16.7
+          },
+          {
+            "answer": "No different",
+            "count": 120,
+            "pct": 40.8
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 21,
+            "pct": 7.1
+          },
+          {
+            "answer": "Much less likely",
+            "count": 11,
+            "pct": 3.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 74,
+            "pct": 25.2
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "Much more likely",
+            "count": 11,
+            "pct": 6.2
+          },
+          {
+            "answer": "Somewhat more likely",
+            "count": 30,
+            "pct": 16.9
+          },
+          {
+            "answer": "No different",
+            "count": 66,
+            "pct": 37.3
+          },
+          {
+            "answer": "Somewhat less likely",
+            "count": 17,
+            "pct": 9.6
+          },
+          {
+            "answer": "Much less likely",
+            "count": 6,
+            "pct": 3.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 47,
+            "pct": 26.6
+          }
+        ]
+      }
+    ]
+  }
+}

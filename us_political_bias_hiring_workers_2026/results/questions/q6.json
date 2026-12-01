@@ -1,0 +1,916 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q6",
+  "question_prompt": "Which of these have you done before or during a job search to keep your political views out of view? Select all that apply.",
+  "type": "multi",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "Made social media accounts private",
+        "count": 197,
+        "pct": 26.7
+      },
+      {
+        "answer": "Deleted past posts",
+        "count": 83,
+        "pct": 11.2
+      },
+      {
+        "answer": "Unfollowed political accounts or groups",
+        "count": 76,
+        "pct": 10.3
+      },
+      {
+        "answer": "Removed political causes or badges from LinkedIn",
+        "count": 76,
+        "pct": 10.3
+      },
+      {
+        "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+        "count": 46,
+        "pct": 6.2
+      },
+      {
+        "answer": "Created a separate professional account",
+        "count": 91,
+        "pct": 12.3
+      },
+      {
+        "answer": "Avoided political topics in interviews",
+        "count": 195,
+        "pct": 26.4
+      },
+      {
+        "answer": "None of these",
+        "count": 365,
+        "pct": 49.5
+      },
+      {
+        "answer": "Other (please specify)",
+        "count": 16,
+        "pct": 2.2
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 104,
+            "pct": 26.7
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 38,
+            "pct": 9.7
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 38,
+            "pct": 9.7
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 38,
+            "pct": 9.7
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 19,
+            "pct": 4.9
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 38,
+            "pct": 9.7
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 93,
+            "pct": 23.8
+          },
+          {
+            "answer": "None of these",
+            "count": 204,
+            "pct": 52.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 12,
+            "pct": 3.1
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 93,
+            "pct": 26.7
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 45,
+            "pct": 12.9
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 38,
+            "pct": 10.9
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 38,
+            "pct": 10.9
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 27,
+            "pct": 7.8
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 53,
+            "pct": 15.2
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 102,
+            "pct": 29.3
+          },
+          {
+            "answer": "None of these",
+            "count": 161,
+            "pct": 46.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 1.1
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 31,
+            "pct": 34.8
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 12,
+            "pct": 13.5
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 8,
+            "pct": 9
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 6,
+            "pct": 6.7
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 3,
+            "pct": 3.4
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 12,
+            "pct": 13.5
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 26,
+            "pct": 29.2
+          },
+          {
+            "answer": "None of these",
+            "count": 42,
+            "pct": 47.2
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 2.2
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 83,
+            "pct": 32.2
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 33,
+            "pct": 12.8
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 33,
+            "pct": 12.8
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 41,
+            "pct": 15.9
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 28,
+            "pct": 10.9
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 44,
+            "pct": 17.1
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 61,
+            "pct": 23.6
+          },
+          {
+            "answer": "None of these",
+            "count": 110,
+            "pct": 42.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 0.8
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 69,
+            "pct": 25.5
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 32,
+            "pct": 11.8
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 25,
+            "pct": 9.2
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 22,
+            "pct": 8.1
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 12,
+            "pct": 4.4
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 28,
+            "pct": 10.3
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 70,
+            "pct": 25.8
+          },
+          {
+            "answer": "None of these",
+            "count": 145,
+            "pct": 53.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 8,
+            "pct": 3
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 14,
+            "pct": 11.7
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 6,
+            "pct": 5
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 10,
+            "pct": 8.3
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 7,
+            "pct": 5.8
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 3,
+            "pct": 2.5
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 7,
+            "pct": 5.8
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 38,
+            "pct": 31.7
+          },
+          {
+            "answer": "None of these",
+            "count": 68,
+            "pct": 56.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 3.3
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 64,
+            "pct": 32.3
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 22,
+            "pct": 11.1
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 23,
+            "pct": 11.6
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 25,
+            "pct": 12.6
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 16,
+            "pct": 8.1
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 27,
+            "pct": 13.6
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 62,
+            "pct": 31.3
+          },
+          {
+            "answer": "None of these",
+            "count": 84,
+            "pct": 42.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 3,
+            "pct": 1.5
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 37,
+            "pct": 40.7
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 13,
+            "pct": 14.3
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 16,
+            "pct": 17.6
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 20,
+            "pct": 22
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 8,
+            "pct": 8.8
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 19,
+            "pct": 20.9
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 24,
+            "pct": 26.4
+          },
+          {
+            "answer": "None of these",
+            "count": 26,
+            "pct": 28.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1.1
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 13,
+            "pct": 26
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 8,
+            "pct": 16
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 9,
+            "pct": 18
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 5,
+            "pct": 10
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 4,
+            "pct": 8
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 4,
+            "pct": 8
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 12,
+            "pct": 24
+          },
+          {
+            "answer": "None of these",
+            "count": 25,
+            "pct": 50
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 2
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 52,
+            "pct": 21.1
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 24,
+            "pct": 9.8
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 15,
+            "pct": 6.1
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 20,
+            "pct": 8.1
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 15,
+            "pct": 6.1
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 22,
+            "pct": 8.9
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 65,
+            "pct": 26.4
+          },
+          {
+            "answer": "None of these",
+            "count": 139,
+            "pct": 56.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 2.4
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "None of these",
+            "count": 5,
+            "pct": 41.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 30,
+            "pct": 21.3
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 16,
+            "pct": 11.3
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 13,
+            "pct": 9.2
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 5,
+            "pct": 3.5
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 3,
+            "pct": 2.1
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 18,
+            "pct": 12.8
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 26,
+            "pct": 18.4
+          },
+          {
+            "answer": "None of these",
+            "count": 86,
+            "pct": 61
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 2.8
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 24,
+            "pct": 18.6
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 14,
+            "pct": 10.9
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 10,
+            "pct": 7.8
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 6,
+            "pct": 4.7
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 4,
+            "pct": 3.1
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 10,
+            "pct": 7.8
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 34,
+            "pct": 26.4
+          },
+          {
+            "answer": "None of these",
+            "count": 67,
+            "pct": 51.9
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 3.1
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 39,
+            "pct": 31
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 16,
+            "pct": 12.7
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 11,
+            "pct": 8.7
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 9,
+            "pct": 7.1
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 8,
+            "pct": 6.3
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 15,
+            "pct": 11.9
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 34,
+            "pct": 27
+          },
+          {
+            "answer": "None of these",
+            "count": 62,
+            "pct": 49.2
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 1.6
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 86,
+            "pct": 29.3
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 25,
+            "pct": 8.5
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 32,
+            "pct": 10.9
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 34,
+            "pct": 11.6
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 19,
+            "pct": 6.5
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 39,
+            "pct": 13.3
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 75,
+            "pct": 25.5
+          },
+          {
+            "answer": "None of these",
+            "count": 142,
+            "pct": 48.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 2
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "Made social media accounts private",
+            "count": 42,
+            "pct": 23.7
+          },
+          {
+            "answer": "Deleted past posts",
+            "count": 25,
+            "pct": 14.1
+          },
+          {
+            "answer": "Unfollowed political accounts or groups",
+            "count": 19,
+            "pct": 10.7
+          },
+          {
+            "answer": "Removed political causes or badges from LinkedIn",
+            "count": 21,
+            "pct": 11.9
+          },
+          {
+            "answer": "Removed campaign, advocacy or political volunteer work from my resume",
+            "count": 11,
+            "pct": 6.2
+          },
+          {
+            "answer": "Created a separate professional account",
+            "count": 24,
+            "pct": 13.6
+          },
+          {
+            "answer": "Avoided political topics in interviews",
+            "count": 49,
+            "pct": 27.7
+          },
+          {
+            "answer": "None of these",
+            "count": 92,
+            "pct": 52
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 2.3
+          }
+        ]
+      }
+    ]
+  }
+}

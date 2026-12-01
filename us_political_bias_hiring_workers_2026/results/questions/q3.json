@@ -1,0 +1,322 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q3",
+  "question_prompt": "Have you applied or interviewed for a job in the past three years?",
+  "type": "single",
+  "note": "The article reports 62.2%: 459 Yes answers out of all 738 respondents, including the 13 who skipped this question.",
+  "overall": {
+    "base": {
+      "n": 725
+    },
+    "cells": [
+      {
+        "answer": "Yes",
+        "count": 459,
+        "pct": 63.3
+      },
+      {
+        "answer": "No",
+        "count": 266,
+        "pct": 36.7
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 383
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 243,
+            "pct": 63.4
+          },
+          {
+            "answer": "No",
+            "count": 140,
+            "pct": 36.6
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 342
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 216,
+            "pct": 63.2
+          },
+          {
+            "answer": "No",
+            "count": 126,
+            "pct": 36.8
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 88
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 70,
+            "pct": 79.5
+          },
+          {
+            "answer": "No",
+            "count": 18,
+            "pct": 20.5
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 255
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 188,
+            "pct": 73.7
+          },
+          {
+            "answer": "No",
+            "count": 67,
+            "pct": 26.3
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 265
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 157,
+            "pct": 59.2
+          },
+          {
+            "answer": "No",
+            "count": 108,
+            "pct": 40.8
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 117
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 44,
+            "pct": 37.6
+          },
+          {
+            "answer": "No",
+            "count": 73,
+            "pct": 62.4
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 197
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 132,
+            "pct": 67
+          },
+          {
+            "answer": "No",
+            "count": 65,
+            "pct": 33
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 87
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 64,
+            "pct": 73.6
+          },
+          {
+            "answer": "No",
+            "count": 23,
+            "pct": 26.4
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 34,
+            "pct": 68
+          },
+          {
+            "answer": "No",
+            "count": 16,
+            "pct": 32
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 243
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 138,
+            "pct": 56.8
+          },
+          {
+            "answer": "No",
+            "count": 105,
+            "pct": 43.2
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "No",
+            "count": 9,
+            "pct": 75
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 136
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 88,
+            "pct": 64.7
+          },
+          {
+            "answer": "No",
+            "count": 48,
+            "pct": 35.3
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 127
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 70,
+            "pct": 55.1
+          },
+          {
+            "answer": "No",
+            "count": 57,
+            "pct": 44.9
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 73,
+            "pct": 57.9
+          },
+          {
+            "answer": "No",
+            "count": 53,
+            "pct": 42.1
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 287
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 188,
+            "pct": 65.5
+          },
+          {
+            "answer": "No",
+            "count": 99,
+            "pct": 34.5
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 173
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 117,
+            "pct": 67.6
+          },
+          {
+            "answer": "No",
+            "count": 56,
+            "pct": 32.4
+          }
+        ]
+      }
+    ]
+  }
+}

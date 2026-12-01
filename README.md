@@ -10,6 +10,8 @@ Newest first:
 
 | Study | Folder | People | Fieldwork | Collected through | What's included |
 | :---- | :----- | -----: | :-------- | :---------------- | :-------------- |
+| US Political Bias in Hiring Survey: Workers and Job Seekers, 2026 | `us_political_bias_hiring_workers_2026/` | 738 | Nov 2026 | SurveyMonkey | responses, results |
+| US Political Bias in Hiring Survey: HR Professionals and Hiring Managers, 2026 | `us_political_bias_hiring_hr_2026/` | 319 | Nov 2026 | SurveyMonkey | responses, results |
 | Enhancv vs. Competitors: Head-to-Head Resume Builder Study, 2026 | `us_resume_builder_head_to_head_2026/` | 210 | Feb–Oct 2026 | Respondent.io | participant profiles, results, transcripts |
 | US Leadership Journey Survey, 2026 | `us_leadership_journey_2026/` | 500 | Sep 2026 | Pollfish | responses, results |
 | US Recruiter Survey on Hiring Seasonality, 2026 | `us_recruiter_hiring_seasonality_2026/` | 500 | Sep 2026 | Pollfish | responses, results |
@@ -23,6 +25,9 @@ Newest first:
 ## Where can I read the findings?
 
 Every study here has at least one article on enhancv.com that reports its results.
+
+**US Political Bias in Hiring Survey: Workers and Job Seekers, 2026** (`us_political_bias_hiring_workers_2026/`) and **US Political Bias in Hiring Survey: HR Professionals and Hiring Managers, 2026** (`us_political_bias_hiring_hr_2026/`)
+- [Half of Workers We Surveyed Hide Their Politics When Job Hunting, and 1 in 3 HR Pros Say Views Have Counted Against a Candidate](https://enhancv.com/blog/political-bias-in-hiring-survey/)
 
 **Enhancv vs. Competitors: Head-to-Head Resume Builder Study, 2026** (`us_resume_builder_head_to_head_2026/`)
 - [The 8 Best Resume Builders of 2026, Tested by 210 Senior Professionals](https://enhancv.com/blog/best-resume-builders/)
@@ -76,12 +81,15 @@ Enhancv applied these rules before publishing:
 - Location stops at the US state for surveys and the US Census region for interviews. ZIP codes, counties, metro areas, and media markets are gone.
 - Ages and household incomes show as ranges.
 - Ethnicity, race, languages spoken, and anything about respondents' children are out.
+- In the political bias surveys, respondents' own political views appear only as totals in `results/`, never in `respondents.json`.
 - Written-in answers to open questions stay private, since free text can reveal who wrote them. Each `survey_meta.json` lists those questions.
 - In the interview studies, a broad profession, seniority level, industry, and company-size band stand in for job titles and employers.
 
 ## Where does the data come from?
 
 The surveys ran on Pollfish, SurveyMonkey, and Prolific. For the head-to-head study, Respondent.io recruited experienced US professionals, and an independent moderator ran every session. Enhancv interviewed the recruiters directly.
+
+The two political bias surveys publish only the responses that passed Enhancv's quality screen, the same samples the article reports. Each survey's `survey_meta.json` gives the screening rule and the number of responses the rule removed.
 
 Each `survey_meta.json` gives the population, method, and fieldwork dates. Survey files also state the weighting.
 

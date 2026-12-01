@@ -1,0 +1,831 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q10",
+  "question_prompt": "Which signals do you use to judge a company's political stance? Select all that apply.",
+  "type": "multi",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "Statements by the CEO or leadership",
+        "count": 334,
+        "pct": 45.3
+      },
+      {
+        "answer": "The company's political donations",
+        "count": 290,
+        "pct": 39.3
+      },
+      {
+        "answer": "The company's social media posts",
+        "count": 282,
+        "pct": 38.2
+      },
+      {
+        "answer": "Its stance on diversity, equity and inclusion programs",
+        "count": 291,
+        "pct": 39.4
+      },
+      {
+        "answer": "Its customers, products or partners",
+        "count": 156,
+        "pct": 21.1
+      },
+      {
+        "answer": "Employee reviews on sites like Glassdoor",
+        "count": 172,
+        "pct": 23.3
+      },
+      {
+        "answer": "News coverage",
+        "count": 164,
+        "pct": 22.2
+      },
+      {
+        "answer": "I don't consider this",
+        "count": 224,
+        "pct": 30.4
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 164,
+            "pct": 42.1
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 134,
+            "pct": 34.4
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 144,
+            "pct": 36.9
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 137,
+            "pct": 35.1
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 81,
+            "pct": 20.8
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 82,
+            "pct": 21
+          },
+          {
+            "answer": "News coverage",
+            "count": 75,
+            "pct": 19.2
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 134,
+            "pct": 34.4
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 170,
+            "pct": 48.9
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 156,
+            "pct": 44.8
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 138,
+            "pct": 39.7
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 154,
+            "pct": 44.3
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 75,
+            "pct": 21.6
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 90,
+            "pct": 25.9
+          },
+          {
+            "answer": "News coverage",
+            "count": 89,
+            "pct": 25.6
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 90,
+            "pct": 25.9
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 42,
+            "pct": 47.2
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 28,
+            "pct": 31.5
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 35,
+            "pct": 39.3
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 33,
+            "pct": 37.1
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 22,
+            "pct": 24.7
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 18,
+            "pct": 20.2
+          },
+          {
+            "answer": "News coverage",
+            "count": 17,
+            "pct": 19.1
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 30,
+            "pct": 33.7
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 131,
+            "pct": 50.8
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 106,
+            "pct": 41.1
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 102,
+            "pct": 39.5
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 105,
+            "pct": 40.7
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 62,
+            "pct": 24
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 75,
+            "pct": 29.1
+          },
+          {
+            "answer": "News coverage",
+            "count": 61,
+            "pct": 23.6
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 66,
+            "pct": 25.6
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 109,
+            "pct": 40.2
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 107,
+            "pct": 39.5
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 99,
+            "pct": 36.5
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 104,
+            "pct": 38.4
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 46,
+            "pct": 17
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 57,
+            "pct": 21
+          },
+          {
+            "answer": "News coverage",
+            "count": 52,
+            "pct": 19.2
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 89,
+            "pct": 32.8
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 52,
+            "pct": 43.3
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 49,
+            "pct": 40.8
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 46,
+            "pct": 38.3
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 49,
+            "pct": 40.8
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 26,
+            "pct": 21.7
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 22,
+            "pct": 18.3
+          },
+          {
+            "answer": "News coverage",
+            "count": 34,
+            "pct": 28.3
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 39,
+            "pct": 32.5
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 99,
+            "pct": 50
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 78,
+            "pct": 39.4
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 73,
+            "pct": 36.9
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 90,
+            "pct": 45.5
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 42,
+            "pct": 21.2
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 50,
+            "pct": 25.3
+          },
+          {
+            "answer": "News coverage",
+            "count": 38,
+            "pct": 19.2
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 58,
+            "pct": 29.3
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 51,
+            "pct": 56
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 48,
+            "pct": 52.7
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 39,
+            "pct": 42.9
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 37,
+            "pct": 40.7
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 25,
+            "pct": 27.5
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 26,
+            "pct": 28.6
+          },
+          {
+            "answer": "News coverage",
+            "count": 16,
+            "pct": 17.6
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 9,
+            "pct": 9.9
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 25,
+            "pct": 50
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 21,
+            "pct": 42
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 21,
+            "pct": 42
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 21,
+            "pct": 42
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 8,
+            "pct": 16
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 16,
+            "pct": 32
+          },
+          {
+            "answer": "News coverage",
+            "count": 16,
+            "pct": 32
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 12,
+            "pct": 24
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 107,
+            "pct": 43.5
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 97,
+            "pct": 39.4
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 103,
+            "pct": 41.9
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 98,
+            "pct": 39.8
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 54,
+            "pct": 22
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 52,
+            "pct": 21.1
+          },
+          {
+            "answer": "News coverage",
+            "count": 61,
+            "pct": 24.8
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 73,
+            "pct": 29.7
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 9,
+            "pct": 75
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 8,
+            "pct": 66.7
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 4,
+            "pct": 33.3
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 5,
+            "pct": 41.7
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 4,
+            "pct": 33.3
+          },
+          {
+            "answer": "News coverage",
+            "count": 8,
+            "pct": 66.7
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 43,
+            "pct": 30.5
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 38,
+            "pct": 27
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 42,
+            "pct": 29.8
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 39,
+            "pct": 27.7
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 22,
+            "pct": 15.6
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 24,
+            "pct": 17
+          },
+          {
+            "answer": "News coverage",
+            "count": 25,
+            "pct": 17.7
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 71,
+            "pct": 50.4
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 63,
+            "pct": 48.8
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 51,
+            "pct": 39.5
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 60,
+            "pct": 46.5
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 51,
+            "pct": 39.5
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 29,
+            "pct": 22.5
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 28,
+            "pct": 21.7
+          },
+          {
+            "answer": "News coverage",
+            "count": 38,
+            "pct": 29.5
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 37,
+            "pct": 28.7
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 60,
+            "pct": 47.6
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 40,
+            "pct": 31.7
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 47,
+            "pct": 37.3
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 50,
+            "pct": 39.7
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 31,
+            "pct": 24.6
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 37,
+            "pct": 29.4
+          },
+          {
+            "answer": "News coverage",
+            "count": 29,
+            "pct": 23
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 40,
+            "pct": 31.7
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 122,
+            "pct": 41.5
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 116,
+            "pct": 39.5
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 100,
+            "pct": 34
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 111,
+            "pct": 37.8
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 47,
+            "pct": 16
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 58,
+            "pct": 19.7
+          },
+          {
+            "answer": "News coverage",
+            "count": 48,
+            "pct": 16.3
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 98,
+            "pct": 33.3
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "Statements by the CEO or leadership",
+            "count": 82,
+            "pct": 46.3
+          },
+          {
+            "answer": "The company's political donations",
+            "count": 78,
+            "pct": 44.1
+          },
+          {
+            "answer": "The company's social media posts",
+            "count": 71,
+            "pct": 40.1
+          },
+          {
+            "answer": "Its stance on diversity, equity and inclusion programs",
+            "count": 71,
+            "pct": 40.1
+          },
+          {
+            "answer": "Its customers, products or partners",
+            "count": 44,
+            "pct": 24.9
+          },
+          {
+            "answer": "Employee reviews on sites like Glassdoor",
+            "count": 42,
+            "pct": 23.7
+          },
+          {
+            "answer": "News coverage",
+            "count": 46,
+            "pct": 26
+          },
+          {
+            "answer": "I don't consider this",
+            "count": 48,
+            "pct": 27.1
+          }
+        ]
+      }
+    ]
+  }
+}

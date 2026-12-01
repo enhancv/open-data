@@ -1,0 +1,491 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q11",
+  "question_prompt": "Would you accept lower pay to work for a company whose values align with yours?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "Yes, up to 5% less",
+        "count": 221,
+        "pct": 29.9
+      },
+      {
+        "answer": "Yes, 6–10% less",
+        "count": 85,
+        "pct": 11.5
+      },
+      {
+        "answer": "Yes, more than 10% less",
+        "count": 35,
+        "pct": 4.7
+      },
+      {
+        "answer": "No",
+        "count": 397,
+        "pct": 53.8
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 121,
+            "pct": 31
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 47,
+            "pct": 12.1
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 19,
+            "pct": 4.9
+          },
+          {
+            "answer": "No",
+            "count": 203,
+            "pct": 52.1
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 100,
+            "pct": 28.7
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 38,
+            "pct": 10.9
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 16,
+            "pct": 4.6
+          },
+          {
+            "answer": "No",
+            "count": 194,
+            "pct": 55.7
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 36,
+            "pct": 40.4
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 4,
+            "pct": 4.5
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 3,
+            "pct": 3.4
+          },
+          {
+            "answer": "No",
+            "count": 46,
+            "pct": 51.7
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 90,
+            "pct": 34.9
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 37,
+            "pct": 14.3
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 8,
+            "pct": 3.1
+          },
+          {
+            "answer": "No",
+            "count": 123,
+            "pct": 47.7
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 62,
+            "pct": 22.9
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 30,
+            "pct": 11.1
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 15,
+            "pct": 5.5
+          },
+          {
+            "answer": "No",
+            "count": 164,
+            "pct": 60.5
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 33,
+            "pct": 27.5
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 14,
+            "pct": 11.7
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 9,
+            "pct": 7.5
+          },
+          {
+            "answer": "No",
+            "count": 64,
+            "pct": 53.3
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 63,
+            "pct": 31.8
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 24,
+            "pct": 12.1
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 17,
+            "pct": 8.6
+          },
+          {
+            "answer": "No",
+            "count": 94,
+            "pct": 47.5
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 37,
+            "pct": 40.7
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 18,
+            "pct": 19.8
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 2,
+            "pct": 2.2
+          },
+          {
+            "answer": "No",
+            "count": 34,
+            "pct": 37.4
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 17,
+            "pct": 34
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 1,
+            "pct": 2
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 2,
+            "pct": 4
+          },
+          {
+            "answer": "No",
+            "count": 30,
+            "pct": 60
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 66,
+            "pct": 26.8
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 25,
+            "pct": 10.2
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 6,
+            "pct": 2.4
+          },
+          {
+            "answer": "No",
+            "count": 149,
+            "pct": 60.6
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "No",
+            "count": 4,
+            "pct": 33.3
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 35,
+            "pct": 24.8
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 15,
+            "pct": 10.6
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 5,
+            "pct": 3.5
+          },
+          {
+            "answer": "No",
+            "count": 86,
+            "pct": 61
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 37,
+            "pct": 28.7
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 14,
+            "pct": 10.9
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 3,
+            "pct": 2.3
+          },
+          {
+            "answer": "No",
+            "count": 75,
+            "pct": 58.1
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 40,
+            "pct": 31.7
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 13,
+            "pct": 10.3
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 6,
+            "pct": 4.8
+          },
+          {
+            "answer": "No",
+            "count": 67,
+            "pct": 53.2
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 88,
+            "pct": 29.9
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 35,
+            "pct": 11.9
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 9,
+            "pct": 3.1
+          },
+          {
+            "answer": "No",
+            "count": 162,
+            "pct": 55.1
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "Yes, up to 5% less",
+            "count": 51,
+            "pct": 28.8
+          },
+          {
+            "answer": "Yes, 6–10% less",
+            "count": 21,
+            "pct": 11.9
+          },
+          {
+            "answer": "Yes, more than 10% less",
+            "count": 16,
+            "pct": 9
+          },
+          {
+            "answer": "No",
+            "count": 89,
+            "pct": 50.3
+          }
+        ]
+      }
+    ]
+  }
+}

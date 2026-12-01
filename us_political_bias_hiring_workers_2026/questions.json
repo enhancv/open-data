@@ -1,0 +1,170 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "Which industry do you work in, or most recently worked in?",
+      "type": "single",
+      "options": [
+        "Education",
+        "Finance, banking or insurance",
+        "Government or public sector",
+        "Healthcare",
+        "Legal or professional services",
+        "Manufacturing",
+        "Marketing, media or advertising",
+        "Nonprofit",
+        "Retail or e-commerce",
+        "Technology",
+        "Other (please specify)"
+      ]
+    },
+    {
+      "id": "Q2",
+      "text": "How would you describe your political views?",
+      "type": "single",
+      "options": [
+        "Very liberal",
+        "Somewhat liberal",
+        "Moderate",
+        "Somewhat conservative",
+        "Very conservative",
+        "I don't identify with any of these",
+        "Prefer not to say"
+      ]
+    },
+    {
+      "id": "Q3",
+      "text": "Have you applied or interviewed for a job in the past three years?",
+      "type": "single",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "note": "The article reports 62.2%: 459 Yes answers out of all 738 respondents, including the 13 who skipped this question."
+    },
+    {
+      "id": "Q4",
+      "text": "Have you felt your political views, affiliations or social media activity hurt your chances in a job application or interview?",
+      "type": "single",
+      "options": [
+        "Yes, definitely",
+        "Yes, I suspect so",
+        "No",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q5",
+      "text": "Has an interviewer asked about your political views?",
+      "type": "single",
+      "options": [
+        "Yes, directly",
+        "Yes, indirectly",
+        "No",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q6",
+      "text": "Which of these have you done before or during a job search to keep your political views out of view? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Made social media accounts private",
+        "Deleted past posts",
+        "Unfollowed political accounts or groups",
+        "Removed political causes or badges from LinkedIn",
+        "Removed campaign, advocacy or political volunteer work from my resume",
+        "Created a separate professional account",
+        "Avoided political topics in interviews",
+        "None of these",
+        "Other (please specify)"
+      ]
+    },
+    {
+      "id": "Q7",
+      "text": "How do you handle political campaign, advocacy or politically linked volunteer experience on your resume?",
+      "type": "single",
+      "options": [
+        "I list it, including the organization's name",
+        "I list the skills and results but leave out the organization's name",
+        "I leave it off entirely",
+        "I don't have this kind of experience"
+      ]
+    },
+    {
+      "id": "Q8",
+      "text": "Compared with others, do you think people with political views like yours are more or less likely to be hired at most companies?",
+      "type": "single",
+      "options": [
+        "Much more likely",
+        "Somewhat more likely",
+        "No different",
+        "Somewhat less likely",
+        "Much less likely",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q9",
+      "text": "Has a company's perceived political stance stopped you from applying or accepting an offer?",
+      "type": "single",
+      "options": [
+        "Yes, I chose not to apply",
+        "Yes, I declined an offer",
+        "Yes, both",
+        "I considered it, but applied or accepted anyway",
+        "No"
+      ]
+    },
+    {
+      "id": "Q10",
+      "text": "Which signals do you use to judge a company's political stance? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Statements by the CEO or leadership",
+        "The company's political donations",
+        "The company's social media posts",
+        "Its stance on diversity, equity and inclusion programs",
+        "Its customers, products or partners",
+        "Employee reviews on sites like Glassdoor",
+        "News coverage",
+        "I don't consider this"
+      ]
+    },
+    {
+      "id": "Q11",
+      "text": "Would you accept lower pay to work for a company whose values align with yours?",
+      "type": "single",
+      "options": [
+        "Yes, up to 5% less",
+        "Yes, 6–10% less",
+        "Yes, more than 10% less",
+        "No"
+      ]
+    },
+    {
+      "id": "Q12",
+      "text": "Should employers be allowed to consider a candidate's political views when hiring?",
+      "type": "single",
+      "options": [
+        "Yes, in any role",
+        "Only when the role is directly political (campaigns, advocacy groups)",
+        "Only based on public conduct, such as threats or harassment online",
+        "No, never",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q13",
+      "text": "As far as you know, does federal law protect job applicants at private companies from being rejected because of their political views?",
+      "type": "single",
+      "options": [
+        "Yes",
+        "No",
+        "It depends on the state",
+        "Not sure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "Which best describes your role?",
+      "type": "single",
+      "options": [
+        "HR leadership (CHRO, VP or head of HR)",
+        "HR business partner or generalist",
+        "Talent acquisition or recruiter",
+        "Hiring manager outside HR",
+        "Other (please specify)"
+      ]
+    },
+    {
+      "id": "Q2",
+      "text": "How many employees does your organization have?",
+      "type": "single",
+      "options": [
+        "Fewer than 50",
+        "50–249",
+        "250–999",
+        "1,000–4,999",
+        "5,000 or more"
+      ]
+    },
+    {
+      "id": "Q3",
+      "text": "Which industry do you work in?",
+      "type": "single",
+      "options": [
+        "Education",
+        "Finance, banking or insurance",
+        "Government or public sector",
+        "Healthcare",
+        "Legal or professional services",
+        "Manufacturing",
+        "Marketing, media or advertising",
+        "Nonprofit",
+        "Retail or e-commerce",
+        "Technology",
+        "Other (please specify)"
+      ],
+      "note": "The article's industry shares (19.6% healthcare, 8.1% technology) count all 418 completed surveys, before the quality screen."
+    },
+    {
+      "id": "Q4",
+      "text": "How would you describe your political views?",
+      "type": "single",
+      "options": [
+        "Very liberal",
+        "Somewhat liberal",
+        "Moderate",
+        "Somewhat conservative",
+        "Very conservative",
+        "I don't identify with any of these",
+        "Prefer not to say"
+      ]
+    },
+    {
+      "id": "Q5",
+      "text": "How often do you review a candidate's online presence or social media before making a hiring decision?",
+      "type": "single",
+      "options": [
+        "Always",
+        "Usually",
+        "Sometimes",
+        "Rarely",
+        "Never"
+      ]
+    },
+    {
+      "id": "Q6",
+      "text": "Where do you look? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "LinkedIn activity",
+        "X or Threads",
+        "Facebook",
+        "Instagram",
+        "TikTok",
+        "Reddit",
+        "A general web search",
+        "A third-party or AI background screening tool",
+        "Other (please specify)"
+      ],
+      "note": "Every respondent saw this question. The results count only the respondents who review a candidate's online presence at least rarely (Q5 other than \"Never\"), as the article does. respondents.json keeps every answer."
+    },
+    {
+      "id": "Q7",
+      "text": "Has a candidate's political views, posts, or perceived affiliation influenced your hiring decision?",
+      "type": "single",
+      "options": [
+        "Yes, in the candidate's favor",
+        "Yes, against the candidate",
+        "Yes, both at different times",
+        "No, never",
+        "Prefer not to say"
+      ]
+    },
+    {
+      "id": "Q8",
+      "text": "How common do you think it is for hiring managers in your industry to factor in candidates' political views?",
+      "type": "single",
+      "options": [
+        "Very common",
+        "Somewhat common",
+        "Not very common",
+        "Not at all common",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q9",
+      "text": "Which of these have you noticed about a candidate's political views during hiring? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Social media posts",
+        "Affiliations or volunteer roles on their resume",
+        "Comments during interviews or small talk",
+        "Clothing, pins or other visible items",
+        "Information from references",
+        "News or public records",
+        "Other (please specify)"
+      ],
+      "note": "The base is 316, as in the article. One respondent's only answer was a write-in of \"N/A\", which counts as no answer."
+    },
+    {
+      "id": "Q10",
+      "text": "When a candidate's views seem to differ from your team's, what concerns come to mind, if any? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Fit with the team",
+        "How clients or customers might react",
+        "Potential workplace conflict",
+        "The company's reputation",
+        "No concerns",
+        "Other (please specify)"
+      ]
+    },
+    {
+      "id": "Q11",
+      "text": "Does your organization use AI or automated tools that scan candidates' online presence?",
+      "type": "single",
+      "options": [
+        "Yes",
+        "No",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q12",
+      "text": "How do you usually view political campaign or advocacy experience on a resume?",
+      "type": "single",
+      "options": [
+        "As a positive",
+        "As neutral, judged on skills and results",
+        "As a negative",
+        "It depends on the cause or organization"
+      ]
+    },
+    {
+      "id": "Q13",
+      "text": "Should employers be allowed to consider a candidate's political views when hiring?",
+      "type": "single",
+      "options": [
+        "Yes, in any role",
+        "Only when the role is directly political (campaigns, advocacy groups)",
+        "Only based on public conduct, such as threats or harassment online",
+        "No, never",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q14",
+      "text": "As far as you know, does federal law protect job applicants at private companies from being rejected because of their political views?",
+      "type": "single",
+      "options": [
+        "Yes",
+        "No",
+        "It depends on the state",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "Q15",
+      "text": "Does your organization have a written policy on considering candidates' political views or social media in hiring?",
+      "type": "single",
+      "options": [
+        "Yes, it prohibits considering them",
+        "Yes, it sets limits on what can be considered",
+        "No",
+        "Not sure"
+      ]
+    }
+  ]
+}

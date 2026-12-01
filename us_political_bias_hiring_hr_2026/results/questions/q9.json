@@ -1,0 +1,711 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q9",
+  "question_prompt": "Which of these have you noticed about a candidate's political views during hiring? Select all that apply.",
+  "type": "multi",
+  "note": "The base is 316, as in the article. One respondent's only answer was a write-in of \"N/A\", which counts as no answer.",
+  "overall": {
+    "base": {
+      "n": 316
+    },
+    "cells": [
+      {
+        "answer": "Social media posts",
+        "count": 168,
+        "pct": 53.2
+      },
+      {
+        "answer": "Affiliations or volunteer roles on their resume",
+        "count": 107,
+        "pct": 33.9
+      },
+      {
+        "answer": "Comments during interviews or small talk",
+        "count": 162,
+        "pct": 51.3
+      },
+      {
+        "answer": "Clothing, pins or other visible items",
+        "count": 92,
+        "pct": 29.1
+      },
+      {
+        "answer": "Information from references",
+        "count": 83,
+        "pct": 26.3
+      },
+      {
+        "answer": "News or public records",
+        "count": 59,
+        "pct": 18.7
+      },
+      {
+        "answer": "Other (please specify)",
+        "count": 11,
+        "pct": 3.5
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 85,
+            "pct": 51.8
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 48,
+            "pct": 29.3
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 84,
+            "pct": 51.2
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 42,
+            "pct": 25.6
+          },
+          {
+            "answer": "Information from references",
+            "count": 41,
+            "pct": 25
+          },
+          {
+            "answer": "News or public records",
+            "count": 24,
+            "pct": 14.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 9,
+            "pct": 5.5
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 149
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 82,
+            "pct": 55
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 57,
+            "pct": 38.3
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 77,
+            "pct": 51.7
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 49,
+            "pct": 32.9
+          },
+          {
+            "answer": "Information from references",
+            "count": 41,
+            "pct": 27.5
+          },
+          {
+            "answer": "News or public records",
+            "count": 34,
+            "pct": 22.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 1.3
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 46
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 29,
+            "pct": 63
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 20,
+            "pct": 43.5
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 24,
+            "pct": 52.2
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 17,
+            "pct": 37
+          },
+          {
+            "answer": "Information from references",
+            "count": 14,
+            "pct": 30.4
+          },
+          {
+            "answer": "News or public records",
+            "count": 8,
+            "pct": 17.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 64,
+            "pct": 57.7
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 48,
+            "pct": 43.2
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 58,
+            "pct": 52.3
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 40,
+            "pct": 36
+          },
+          {
+            "answer": "Information from references",
+            "count": 32,
+            "pct": 28.8
+          },
+          {
+            "answer": "News or public records",
+            "count": 22,
+            "pct": 19.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 63,
+            "pct": 51.6
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 30,
+            "pct": 24.6
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 62,
+            "pct": 50.8
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 28,
+            "pct": 23
+          },
+          {
+            "answer": "Information from references",
+            "count": 31,
+            "pct": 25.4
+          },
+          {
+            "answer": "News or public records",
+            "count": 26,
+            "pct": 21.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 7,
+            "pct": 5.7
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 11,
+            "pct": 32.4
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 7,
+            "pct": 20.6
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 17,
+            "pct": 50
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 6,
+            "pct": 17.6
+          },
+          {
+            "answer": "Information from references",
+            "count": 5,
+            "pct": 14.7
+          },
+          {
+            "answer": "News or public records",
+            "count": 2,
+            "pct": 5.9
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 11.8
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 26,
+            "pct": 55.3
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 17,
+            "pct": 36.2
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 26,
+            "pct": 55.3
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 15,
+            "pct": 31.9
+          },
+          {
+            "answer": "Information from references",
+            "count": 12,
+            "pct": 25.5
+          },
+          {
+            "answer": "News or public records",
+            "count": 9,
+            "pct": 19.1
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 4.3
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 11,
+            "pct": 64.7
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 6,
+            "pct": 35.3
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 9,
+            "pct": 52.9
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 2,
+            "pct": 11.8
+          },
+          {
+            "answer": "Information from references",
+            "count": 7,
+            "pct": 41.2
+          },
+          {
+            "answer": "News or public records",
+            "count": 3,
+            "pct": 17.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 4,
+            "pct": 33.3
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "Information from references",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "News or public records",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 50,
+            "pct": 54.9
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 32,
+            "pct": 35.2
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 56,
+            "pct": 61.5
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 28,
+            "pct": 30.8
+          },
+          {
+            "answer": "Information from references",
+            "count": 23,
+            "pct": 25.3
+          },
+          {
+            "answer": "News or public records",
+            "count": 15,
+            "pct": 16.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 2.2
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 72,
+            "pct": 50.7
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 46,
+            "pct": 32.4
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 62,
+            "pct": 43.7
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 43,
+            "pct": 30.3
+          },
+          {
+            "answer": "Information from references",
+            "count": 38,
+            "pct": 26.8
+          },
+          {
+            "answer": "News or public records",
+            "count": 31,
+            "pct": 21.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 4.2
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 43,
+            "pct": 55.1
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 26,
+            "pct": 33.3
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 44,
+            "pct": 56.4
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 28,
+            "pct": 35.9
+          },
+          {
+            "answer": "Information from references",
+            "count": 24,
+            "pct": 30.8
+          },
+          {
+            "answer": "News or public records",
+            "count": 18,
+            "pct": 23.1
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1.3
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 32,
+            "pct": 57.1
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 19,
+            "pct": 33.9
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 21,
+            "pct": 37.5
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 12,
+            "pct": 21.4
+          },
+          {
+            "answer": "Information from references",
+            "count": 12,
+            "pct": 21.4
+          },
+          {
+            "answer": "News or public records",
+            "count": 11,
+            "pct": 19.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1.8
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 63,
+            "pct": 52.9
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 39,
+            "pct": 32.8
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 67,
+            "pct": 56.3
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 39,
+            "pct": 32.8
+          },
+          {
+            "answer": "Information from references",
+            "count": 33,
+            "pct": 27.7
+          },
+          {
+            "answer": "News or public records",
+            "count": 15,
+            "pct": 12.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 3.4
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 59
+        },
+        "cells": [
+          {
+            "answer": "Social media posts",
+            "count": 28,
+            "pct": 47.5
+          },
+          {
+            "answer": "Affiliations or volunteer roles on their resume",
+            "count": 20,
+            "pct": 33.9
+          },
+          {
+            "answer": "Comments during interviews or small talk",
+            "count": 29,
+            "pct": 49.2
+          },
+          {
+            "answer": "Clothing, pins or other visible items",
+            "count": 11,
+            "pct": 18.6
+          },
+          {
+            "answer": "Information from references",
+            "count": 13,
+            "pct": 22
+          },
+          {
+            "answer": "News or public records",
+            "count": 14,
+            "pct": 23.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 5,
+            "pct": 8.5
+          }
+        ]
+      }
+    ]
+  }
+}

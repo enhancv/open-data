@@ -1,0 +1,50 @@
+{
+  "slug": "us_political_bias_hiring_hr_2026",
+  "title": "US Political Bias in Hiring Survey: HR Professionals and Hiring Managers, 2026",
+  "questionnaire_title": "Candidate Screening in Today's Workplace",
+  "country": "US",
+  "year": 2026,
+  "fieldwork_start": "2026-11-02",
+  "fieldwork_end": "2026-11-03",
+  "sample_n": 319,
+  "vendor": "SurveyMonkey",
+  "population": "US adults whose panel job function is human resources",
+  "topic_tags": [
+    "political views",
+    "hiring bias",
+    "candidate screening",
+    "social media screening",
+    "AI screening tools",
+    "employment law"
+  ],
+  "weighting": "Unweighted.",
+  "suppression_threshold": 10,
+  "quality_screening": {
+    "completed_responses": 418,
+    "removed_under_60_seconds": 44,
+    "removed_first_answer_pattern": 55,
+    "published_responses": 319,
+    "rule": "Enhancv removed every response that finished in under 60 seconds. From the rest, Enhancv removed every response that picked the first answer option on five or more of the core questions below. This dataset leaves the removed responses out.",
+    "core_questions_first_option": {
+      "Q5": "Always",
+      "Q7": "Yes, in the candidate's favor",
+      "Q8": "Very common",
+      "Q11": "Yes",
+      "Q12": "As a positive",
+      "Q13": "Yes, in any role",
+      "Q14": "Yes",
+      "Q15": "Yes, it prohibits considering them"
+    }
+  },
+  "write_in_rule": "An \"Other (please specify)\" write-in of exactly \"N/A\" or \"None\" counts as unticked, as in the article's analysis.",
+  "companion_survey": "us_political_bias_hiring_workers_2026",
+  "not_published": {
+    "reason": "Political views are sensitive personal data. The results files report this question as totals and breakdowns. The respondent records leave it out.",
+    "questions": [
+      {
+        "id": "Q4",
+        "text": "How would you describe your political views?"
+      }
+    ]
+  }
+}
