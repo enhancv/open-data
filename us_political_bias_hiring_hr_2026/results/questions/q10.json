@@ -1,0 +1,630 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q10",
+  "question_prompt": "When a candidate's views seem to differ from your team's, what concerns come to mind, if any? Select all that apply.",
+  "type": "multi",
+  "overall": {
+    "base": {
+      "n": 317
+    },
+    "cells": [
+      {
+        "answer": "Fit with the team",
+        "count": 124,
+        "pct": 39.1
+      },
+      {
+        "answer": "How clients or customers might react",
+        "count": 118,
+        "pct": 37.2
+      },
+      {
+        "answer": "Potential workplace conflict",
+        "count": 126,
+        "pct": 39.7
+      },
+      {
+        "answer": "The company's reputation",
+        "count": 88,
+        "pct": 27.8
+      },
+      {
+        "answer": "No concerns",
+        "count": 94,
+        "pct": 29.7
+      },
+      {
+        "answer": "Other (please specify)",
+        "count": 1,
+        "pct": 0.3
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 55,
+            "pct": 33.5
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 55,
+            "pct": 33.5
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 64,
+            "pct": 39
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 40,
+            "pct": 24.4
+          },
+          {
+            "answer": "No concerns",
+            "count": 57,
+            "pct": 34.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 0.6
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 69,
+            "pct": 46
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 62,
+            "pct": 41.3
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 61,
+            "pct": 40.7
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 47,
+            "pct": 31.3
+          },
+          {
+            "answer": "No concerns",
+            "count": 37,
+            "pct": 24.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 21,
+            "pct": 44.7
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 23,
+            "pct": 48.9
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 23,
+            "pct": 48.9
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 13,
+            "pct": 27.7
+          },
+          {
+            "answer": "No concerns",
+            "count": 10,
+            "pct": 21.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 2.1
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 53,
+            "pct": 47.7
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 52,
+            "pct": 46.8
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 54,
+            "pct": 48.6
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 45,
+            "pct": 40.5
+          },
+          {
+            "answer": "No concerns",
+            "count": 23,
+            "pct": 20.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 40,
+            "pct": 32.8
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 35,
+            "pct": 28.7
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 36,
+            "pct": 29.5
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 21,
+            "pct": 17.2
+          },
+          {
+            "answer": "No concerns",
+            "count": 47,
+            "pct": 38.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 10,
+            "pct": 29.4
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 7,
+            "pct": 20.6
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 12,
+            "pct": 35.3
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 8,
+            "pct": 23.5
+          },
+          {
+            "answer": "No concerns",
+            "count": 14,
+            "pct": 41.2
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 19,
+            "pct": 39.6
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 16,
+            "pct": 33.3
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 17,
+            "pct": 35.4
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 14,
+            "pct": 29.2
+          },
+          {
+            "answer": "No concerns",
+            "count": 20,
+            "pct": 41.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 5,
+            "pct": 29.4
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 5,
+            "pct": 29.4
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 3,
+            "pct": 17.6
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 6,
+            "pct": 35.3
+          },
+          {
+            "answer": "No concerns",
+            "count": 6,
+            "pct": 35.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 5,
+            "pct": 41.7
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "No concerns",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 33,
+            "pct": 36.3
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 39,
+            "pct": 42.9
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 40,
+            "pct": 44
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 26,
+            "pct": 28.6
+          },
+          {
+            "answer": "No concerns",
+            "count": 24,
+            "pct": 26.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 59,
+            "pct": 41.5
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 56,
+            "pct": 39.4
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 59,
+            "pct": 41.5
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 39,
+            "pct": 27.5
+          },
+          {
+            "answer": "No concerns",
+            "count": 36,
+            "pct": 25.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 0.7
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 30,
+            "pct": 38.5
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 34,
+            "pct": 43.6
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 34,
+            "pct": 43.6
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 25,
+            "pct": 32.1
+          },
+          {
+            "answer": "No concerns",
+            "count": 17,
+            "pct": 21.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 1.3
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 19,
+            "pct": 33.9
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 21,
+            "pct": 37.5
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 18,
+            "pct": 32.1
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 13,
+            "pct": 23.2
+          },
+          {
+            "answer": "No concerns",
+            "count": 14,
+            "pct": 25
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 51,
+            "pct": 42.9
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 40,
+            "pct": 33.6
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 48,
+            "pct": 40.3
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 32,
+            "pct": 26.9
+          },
+          {
+            "answer": "No concerns",
+            "count": 40,
+            "pct": 33.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "Fit with the team",
+            "count": 23,
+            "pct": 38.3
+          },
+          {
+            "answer": "How clients or customers might react",
+            "count": 22,
+            "pct": 36.7
+          },
+          {
+            "answer": "Potential workplace conflict",
+            "count": 25,
+            "pct": 41.7
+          },
+          {
+            "answer": "The company's reputation",
+            "count": 17,
+            "pct": 28.3
+          },
+          {
+            "answer": "No concerns",
+            "count": 23,
+            "pct": 38.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      }
+    ]
+  }
+}

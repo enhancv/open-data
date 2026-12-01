@@ -1,0 +1,48 @@
+{
+  "slug": "us_political_bias_hiring_workers_2026",
+  "title": "US Political Bias in Hiring Survey: Workers and Job Seekers, 2026",
+  "questionnaire_title": "Applying for Jobs Today: A Survey for Workers and Job Seekers",
+  "country": "US",
+  "year": 2026,
+  "fieldwork_start": "2026-11-02",
+  "fieldwork_end": "2026-11-03",
+  "sample_n": 738,
+  "vendor": "SurveyMonkey",
+  "population": "US adults who are employed or looking for work",
+  "topic_tags": [
+    "political views",
+    "hiring bias",
+    "job search",
+    "social media",
+    "resumes",
+    "employment law"
+  ],
+  "weighting": "Unweighted.",
+  "suppression_threshold": 10,
+  "quality_screening": {
+    "completed_responses": 1008,
+    "removed_under_60_seconds": 158,
+    "removed_first_answer_pattern": 112,
+    "published_responses": 738,
+    "rule": "Enhancv removed every response that finished in under 60 seconds. From the rest, Enhancv removed every response that picked the first answer option on five or more of the core questions below. This dataset leaves the removed responses out.",
+    "core_questions_first_option": {
+      "Q4": "Yes, definitely",
+      "Q5": "Yes, directly",
+      "Q7": "I list it, including the organization's name",
+      "Q8": "Much more likely",
+      "Q9": "Yes, I chose not to apply",
+      "Q12": "Yes, in any role",
+      "Q13": "Yes"
+    }
+  },
+  "companion_survey": "us_political_bias_hiring_hr_2026",
+  "not_published": {
+    "reason": "Political views are sensitive personal data. The results files report this question as totals and breakdowns. The respondent records leave it out.",
+    "questions": [
+      {
+        "id": "Q2",
+        "text": "How would you describe your political views?"
+      }
+    ]
+  }
+}

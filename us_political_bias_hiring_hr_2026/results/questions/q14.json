@@ -1,0 +1,470 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q14",
+  "question_prompt": "As far as you know, does federal law protect job applicants at private companies from being rejected because of their political views?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 315
+    },
+    "cells": [
+      {
+        "answer": "Yes",
+        "count": 113,
+        "pct": 35.9
+      },
+      {
+        "answer": "No",
+        "count": 69,
+        "pct": 21.9
+      },
+      {
+        "answer": "It depends on the state",
+        "count": 73,
+        "pct": 23.2
+      },
+      {
+        "answer": "Not sure",
+        "count": 60,
+        "pct": 19
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 46,
+            "pct": 28
+          },
+          {
+            "answer": "No",
+            "count": 39,
+            "pct": 23.8
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 43,
+            "pct": 26.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 36,
+            "pct": 22
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 67,
+            "pct": 44.7
+          },
+          {
+            "answer": "No",
+            "count": 29,
+            "pct": 19.3
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 30,
+            "pct": 20
+          },
+          {
+            "answer": "Not sure",
+            "count": 24,
+            "pct": 16
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 8,
+            "pct": 17
+          },
+          {
+            "answer": "No",
+            "count": 14,
+            "pct": 29.8
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 21,
+            "pct": 44.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 4,
+            "pct": 8.5
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 47,
+            "pct": 42.3
+          },
+          {
+            "answer": "No",
+            "count": 26,
+            "pct": 23.4
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 22,
+            "pct": 19.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 16,
+            "pct": 14.4
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 47,
+            "pct": 38.5
+          },
+          {
+            "answer": "No",
+            "count": 21,
+            "pct": 17.2
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 20,
+            "pct": 16.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 34,
+            "pct": 27.9
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 11,
+            "pct": 32.4
+          },
+          {
+            "answer": "No",
+            "count": 7,
+            "pct": 20.6
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 10,
+            "pct": 29.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 17.6
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 18,
+            "pct": 37.5
+          },
+          {
+            "answer": "No",
+            "count": 14,
+            "pct": 29.2
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 6,
+            "pct": 12.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 10,
+            "pct": 20.8
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 4,
+            "pct": 23.5
+          },
+          {
+            "answer": "No",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 6,
+            "pct": 35.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 7,
+            "pct": 41.2
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 6,
+            "pct": 50
+          },
+          {
+            "answer": "No",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 2,
+            "pct": 16.7
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 31,
+            "pct": 34.1
+          },
+          {
+            "answer": "No",
+            "count": 20,
+            "pct": 22
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 25,
+            "pct": 27.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 15,
+            "pct": 16.5
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 52,
+            "pct": 36.6
+          },
+          {
+            "answer": "No",
+            "count": 31,
+            "pct": 21.8
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 35,
+            "pct": 24.6
+          },
+          {
+            "answer": "Not sure",
+            "count": 24,
+            "pct": 16.9
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 31,
+            "pct": 39.7
+          },
+          {
+            "answer": "No",
+            "count": 15,
+            "pct": 19.2
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 20,
+            "pct": 25.6
+          },
+          {
+            "answer": "Not sure",
+            "count": 12,
+            "pct": 15.4
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 15,
+            "pct": 26.8
+          },
+          {
+            "answer": "No",
+            "count": 15,
+            "pct": 26.8
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 14,
+            "pct": 25
+          },
+          {
+            "answer": "Not sure",
+            "count": 12,
+            "pct": 21.4
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 49,
+            "pct": 41.2
+          },
+          {
+            "answer": "No",
+            "count": 22,
+            "pct": 18.5
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 25,
+            "pct": 21
+          },
+          {
+            "answer": "Not sure",
+            "count": 23,
+            "pct": 19.3
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 17,
+            "pct": 28.3
+          },
+          {
+            "answer": "No",
+            "count": 16,
+            "pct": 26.7
+          },
+          {
+            "answer": "It depends on the state",
+            "count": 14,
+            "pct": 23.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 13,
+            "pct": 21.7
+          }
+        ]
+      }
+    ]
+  }
+}

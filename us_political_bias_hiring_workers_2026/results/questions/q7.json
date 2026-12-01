@@ -1,0 +1,491 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q7",
+  "question_prompt": "How do you handle political campaign, advocacy or politically linked volunteer experience on your resume?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "I list it, including the organization's name",
+        "count": 52,
+        "pct": 7
+      },
+      {
+        "answer": "I list the skills and results but leave out the organization's name",
+        "count": 108,
+        "pct": 14.6
+      },
+      {
+        "answer": "I leave it off entirely",
+        "count": 213,
+        "pct": 28.9
+      },
+      {
+        "answer": "I don't have this kind of experience",
+        "count": 365,
+        "pct": 49.5
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 18,
+            "pct": 4.6
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 62,
+            "pct": 15.9
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 113,
+            "pct": 29
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 197,
+            "pct": 50.5
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 34,
+            "pct": 9.8
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 46,
+            "pct": 13.2
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 100,
+            "pct": 28.7
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 168,
+            "pct": 48.3
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 5,
+            "pct": 5.6
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 12,
+            "pct": 13.5
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 24,
+            "pct": 27
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 48,
+            "pct": 53.9
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 26,
+            "pct": 10.1
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 60,
+            "pct": 23.3
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 58,
+            "pct": 22.5
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 114,
+            "pct": 44.2
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 11,
+            "pct": 4.1
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 32,
+            "pct": 11.8
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 84,
+            "pct": 31
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 144,
+            "pct": 53.1
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 10,
+            "pct": 8.3
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 4,
+            "pct": 3.3
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 47,
+            "pct": 39.2
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 59,
+            "pct": 49.2
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 19,
+            "pct": 9.6
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 29,
+            "pct": 14.6
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 62,
+            "pct": 31.3
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 88,
+            "pct": 44.4
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 10,
+            "pct": 11
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 31,
+            "pct": 34.1
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 22,
+            "pct": 24.2
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 28,
+            "pct": 30.8
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 7,
+            "pct": 14
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 6,
+            "pct": 12
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 11,
+            "pct": 22
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 26,
+            "pct": 52
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 11,
+            "pct": 4.5
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 26,
+            "pct": 10.6
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 70,
+            "pct": 28.5
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 139,
+            "pct": 56.5
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 7,
+            "pct": 58.3
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 3,
+            "pct": 25
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 3,
+            "pct": 2.1
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 16,
+            "pct": 11.3
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 41,
+            "pct": 29.1
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 81,
+            "pct": 57.4
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 8,
+            "pct": 6.2
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 9,
+            "pct": 7
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 35,
+            "pct": 27.1
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 77,
+            "pct": 59.7
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 12,
+            "pct": 9.5
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 12,
+            "pct": 9.5
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 35,
+            "pct": 27.8
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 67,
+            "pct": 53.2
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 16,
+            "pct": 5.4
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 61,
+            "pct": 20.7
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 86,
+            "pct": 29.3
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 131,
+            "pct": 44.6
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "I list it, including the organization's name",
+            "count": 14,
+            "pct": 7.9
+          },
+          {
+            "answer": "I list the skills and results but leave out the organization's name",
+            "count": 21,
+            "pct": 11.9
+          },
+          {
+            "answer": "I leave it off entirely",
+            "count": 56,
+            "pct": 31.6
+          },
+          {
+            "answer": "I don't have this kind of experience",
+            "count": 86,
+            "pct": 48.6
+          }
+        ]
+      }
+    ]
+  }
+}

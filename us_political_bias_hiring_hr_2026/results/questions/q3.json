@@ -1,0 +1,1031 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q3",
+  "question_prompt": "Which industry do you work in?",
+  "type": "single",
+  "note": "The article's industry shares (19.6% healthcare, 8.1% technology) count all 418 completed surveys, before the quality screen.",
+  "overall": {
+    "base": {
+      "n": 319
+    },
+    "cells": [
+      {
+        "answer": "Education",
+        "count": 39,
+        "pct": 12.2
+      },
+      {
+        "answer": "Finance, banking or insurance",
+        "count": 19,
+        "pct": 6
+      },
+      {
+        "answer": "Government or public sector",
+        "count": 15,
+        "pct": 4.7
+      },
+      {
+        "answer": "Healthcare",
+        "count": 65,
+        "pct": 20.4
+      },
+      {
+        "answer": "Legal or professional services",
+        "count": 13,
+        "pct": 4.1
+      },
+      {
+        "answer": "Manufacturing",
+        "count": 47,
+        "pct": 14.7
+      },
+      {
+        "answer": "Marketing, media or advertising",
+        "count": 7,
+        "pct": 2.2
+      },
+      {
+        "answer": "Nonprofit",
+        "count": 13,
+        "pct": 4.1
+      },
+      {
+        "answer": "Retail or e-commerce",
+        "count": 30,
+        "pct": 9.4
+      },
+      {
+        "answer": "Technology",
+        "count": 25,
+        "pct": 7.8
+      },
+      {
+        "answer": "Other (please specify)",
+        "count": 46,
+        "pct": 14.4
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 22,
+            "pct": 13.4
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 6,
+            "pct": 3.7
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 4,
+            "pct": 2.4
+          },
+          {
+            "answer": "Healthcare",
+            "count": 41,
+            "pct": 25
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 7,
+            "pct": 4.3
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 23,
+            "pct": 14
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 3,
+            "pct": 1.8
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 6,
+            "pct": 3.7
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 14,
+            "pct": 8.5
+          },
+          {
+            "answer": "Technology",
+            "count": 10,
+            "pct": 6.1
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 28,
+            "pct": 17.1
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 15,
+            "pct": 10
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 13,
+            "pct": 8.7
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 10,
+            "pct": 6.7
+          },
+          {
+            "answer": "Healthcare",
+            "count": 24,
+            "pct": 16
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 6,
+            "pct": 4
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 24,
+            "pct": 16
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 4,
+            "pct": 2.7
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 7,
+            "pct": 4.7
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 14,
+            "pct": 9.3
+          },
+          {
+            "answer": "Technology",
+            "count": 15,
+            "pct": 10
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 18,
+            "pct": 12
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 7,
+            "pct": 14.9
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 5,
+            "pct": 10.6
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 1,
+            "pct": 2.1
+          },
+          {
+            "answer": "Healthcare",
+            "count": 9,
+            "pct": 19.1
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 1,
+            "pct": 2.1
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 5,
+            "pct": 10.6
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 2,
+            "pct": 4.3
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 2,
+            "pct": 4.3
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 5,
+            "pct": 10.6
+          },
+          {
+            "answer": "Technology",
+            "count": 3,
+            "pct": 6.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 7,
+            "pct": 14.9
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 8,
+            "pct": 7.2
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 11,
+            "pct": 9.9
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 3,
+            "pct": 2.7
+          },
+          {
+            "answer": "Healthcare",
+            "count": 21,
+            "pct": 18.9
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 4,
+            "pct": 3.6
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 20,
+            "pct": 18
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 4,
+            "pct": 3.6
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 4,
+            "pct": 3.6
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 13,
+            "pct": 11.7
+          },
+          {
+            "answer": "Technology",
+            "count": 13,
+            "pct": 11.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 10,
+            "pct": 9
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 16,
+            "pct": 13.1
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 3,
+            "pct": 2.5
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 9,
+            "pct": 7.4
+          },
+          {
+            "answer": "Healthcare",
+            "count": 26,
+            "pct": 21.3
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 6,
+            "pct": 4.9
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 16,
+            "pct": 13.1
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 1,
+            "pct": 0.8
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 5,
+            "pct": 4.1
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 8,
+            "pct": 6.6
+          },
+          {
+            "answer": "Technology",
+            "count": 9,
+            "pct": 7.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 23,
+            "pct": 18.9
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 6,
+            "pct": 17.6
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 1,
+            "pct": 2.9
+          },
+          {
+            "answer": "Healthcare",
+            "count": 9,
+            "pct": 26.5
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 2,
+            "pct": 5.9
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 6,
+            "pct": 17.6
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 2,
+            "pct": 5.9
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 2,
+            "pct": 5.9
+          },
+          {
+            "answer": "Technology",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 17.6
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 7,
+            "pct": 14.6
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 3,
+            "pct": 6.3
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 8,
+            "pct": 16.7
+          },
+          {
+            "answer": "Healthcare",
+            "count": 8,
+            "pct": 16.7
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 1,
+            "pct": 2.1
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 4,
+            "pct": 8.3
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 1,
+            "pct": 2.1
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 3,
+            "pct": 6.3
+          },
+          {
+            "answer": "Technology",
+            "count": 4,
+            "pct": 8.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 9,
+            "pct": 18.8
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 2,
+            "pct": 11.8
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Healthcare",
+            "count": 7,
+            "pct": 41.2
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 2,
+            "pct": 11.8
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "Technology",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 2,
+            "pct": 11.8
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Healthcare",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Technology",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 14,
+            "pct": 15.4
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 6,
+            "pct": 6.6
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 4,
+            "pct": 4.4
+          },
+          {
+            "answer": "Healthcare",
+            "count": 12,
+            "pct": 13.2
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 7,
+            "pct": 7.7
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 14,
+            "pct": 15.4
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 1,
+            "pct": 1.1
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 3,
+            "pct": 3.3
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 11,
+            "pct": 12.1
+          },
+          {
+            "answer": "Technology",
+            "count": 7,
+            "pct": 7.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 12,
+            "pct": 13.2
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 13,
+            "pct": 9.2
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 9,
+            "pct": 6.3
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 2,
+            "pct": 1.4
+          },
+          {
+            "answer": "Healthcare",
+            "count": 35,
+            "pct": 24.6
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 3,
+            "pct": 2.1
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 24,
+            "pct": 16.9
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 5,
+            "pct": 3.5
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 8,
+            "pct": 5.6
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 12,
+            "pct": 8.5
+          },
+          {
+            "answer": "Technology",
+            "count": 11,
+            "pct": 7.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 20,
+            "pct": 14.1
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 14,
+            "pct": 17.9
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 5,
+            "pct": 6.4
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 2,
+            "pct": 2.6
+          },
+          {
+            "answer": "Healthcare",
+            "count": 16,
+            "pct": 20.5
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 3,
+            "pct": 3.8
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 14,
+            "pct": 17.9
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 4,
+            "pct": 5.1
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 3,
+            "pct": 3.8
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 5,
+            "pct": 6.4
+          },
+          {
+            "answer": "Technology",
+            "count": 2,
+            "pct": 2.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 10,
+            "pct": 12.8
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 6,
+            "pct": 10.7
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 2,
+            "pct": 3.6
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 2,
+            "pct": 3.6
+          },
+          {
+            "answer": "Healthcare",
+            "count": 17,
+            "pct": 30.4
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 2,
+            "pct": 3.6
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 9,
+            "pct": 16.1
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 3,
+            "pct": 5.4
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 4,
+            "pct": 7.1
+          },
+          {
+            "answer": "Technology",
+            "count": 7,
+            "pct": 12.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 4,
+            "pct": 7.1
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 12,
+            "pct": 10.1
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 6,
+            "pct": 5
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 2,
+            "pct": 1.7
+          },
+          {
+            "answer": "Healthcare",
+            "count": 22,
+            "pct": 18.5
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 1,
+            "pct": 0.8
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 17,
+            "pct": 14.3
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 3,
+            "pct": 2.5
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 4,
+            "pct": 3.4
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 16,
+            "pct": 13.4
+          },
+          {
+            "answer": "Technology",
+            "count": 12,
+            "pct": 10.1
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 24,
+            "pct": 20.2
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "Education",
+            "count": 4,
+            "pct": 6.7
+          },
+          {
+            "answer": "Finance, banking or insurance",
+            "count": 6,
+            "pct": 10
+          },
+          {
+            "answer": "Government or public sector",
+            "count": 8,
+            "pct": 13.3
+          },
+          {
+            "answer": "Healthcare",
+            "count": 10,
+            "pct": 16.7
+          },
+          {
+            "answer": "Legal or professional services",
+            "count": 7,
+            "pct": 11.7
+          },
+          {
+            "answer": "Manufacturing",
+            "count": 7,
+            "pct": 11.7
+          },
+          {
+            "answer": "Marketing, media or advertising",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Nonprofit",
+            "count": 3,
+            "pct": 5
+          },
+          {
+            "answer": "Retail or e-commerce",
+            "count": 3,
+            "pct": 5
+          },
+          {
+            "answer": "Technology",
+            "count": 4,
+            "pct": 6.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 8,
+            "pct": 13.3
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,550 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q5",
+  "question_prompt": "How often do you review a candidate's online presence or social media before making a hiring decision?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 317
+    },
+    "cells": [
+      {
+        "answer": "Always",
+        "count": 61,
+        "pct": 19.2
+      },
+      {
+        "answer": "Usually",
+        "count": 111,
+        "pct": 35
+      },
+      {
+        "answer": "Sometimes",
+        "count": 77,
+        "pct": 24.3
+      },
+      {
+        "answer": "Rarely",
+        "count": 31,
+        "pct": 9.8
+      },
+      {
+        "answer": "Never",
+        "count": 37,
+        "pct": 11.7
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 23,
+            "pct": 14
+          },
+          {
+            "answer": "Usually",
+            "count": 57,
+            "pct": 34.8
+          },
+          {
+            "answer": "Sometimes",
+            "count": 43,
+            "pct": 26.2
+          },
+          {
+            "answer": "Rarely",
+            "count": 17,
+            "pct": 10.4
+          },
+          {
+            "answer": "Never",
+            "count": 24,
+            "pct": 14.6
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 36,
+            "pct": 24
+          },
+          {
+            "answer": "Usually",
+            "count": 53,
+            "pct": 35.3
+          },
+          {
+            "answer": "Sometimes",
+            "count": 34,
+            "pct": 22.7
+          },
+          {
+            "answer": "Rarely",
+            "count": 14,
+            "pct": 9.3
+          },
+          {
+            "answer": "Never",
+            "count": 13,
+            "pct": 8.7
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 13,
+            "pct": 27.7
+          },
+          {
+            "answer": "Usually",
+            "count": 17,
+            "pct": 36.2
+          },
+          {
+            "answer": "Sometimes",
+            "count": 10,
+            "pct": 21.3
+          },
+          {
+            "answer": "Rarely",
+            "count": 3,
+            "pct": 6.4
+          },
+          {
+            "answer": "Never",
+            "count": 4,
+            "pct": 8.5
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 20,
+            "pct": 18
+          },
+          {
+            "answer": "Usually",
+            "count": 49,
+            "pct": 44.1
+          },
+          {
+            "answer": "Sometimes",
+            "count": 31,
+            "pct": 27.9
+          },
+          {
+            "answer": "Rarely",
+            "count": 6,
+            "pct": 5.4
+          },
+          {
+            "answer": "Never",
+            "count": 5,
+            "pct": 4.5
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 20,
+            "pct": 16.4
+          },
+          {
+            "answer": "Usually",
+            "count": 35,
+            "pct": 28.7
+          },
+          {
+            "answer": "Sometimes",
+            "count": 30,
+            "pct": 24.6
+          },
+          {
+            "answer": "Rarely",
+            "count": 18,
+            "pct": 14.8
+          },
+          {
+            "answer": "Never",
+            "count": 19,
+            "pct": 15.6
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 6,
+            "pct": 17.6
+          },
+          {
+            "answer": "Usually",
+            "count": 9,
+            "pct": 26.5
+          },
+          {
+            "answer": "Sometimes",
+            "count": 6,
+            "pct": 17.6
+          },
+          {
+            "answer": "Rarely",
+            "count": 4,
+            "pct": 11.8
+          },
+          {
+            "answer": "Never",
+            "count": 9,
+            "pct": 26.5
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 11,
+            "pct": 22.9
+          },
+          {
+            "answer": "Usually",
+            "count": 16,
+            "pct": 33.3
+          },
+          {
+            "answer": "Sometimes",
+            "count": 8,
+            "pct": 16.7
+          },
+          {
+            "answer": "Rarely",
+            "count": 6,
+            "pct": 12.5
+          },
+          {
+            "answer": "Never",
+            "count": 7,
+            "pct": 14.6
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 5,
+            "pct": 29.4
+          },
+          {
+            "answer": "Usually",
+            "count": 4,
+            "pct": 23.5
+          },
+          {
+            "answer": "Sometimes",
+            "count": 4,
+            "pct": 23.5
+          },
+          {
+            "answer": "Rarely",
+            "count": 4,
+            "pct": 23.5
+          },
+          {
+            "answer": "Never",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "Usually",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "Sometimes",
+            "count": 5,
+            "pct": 41.7
+          },
+          {
+            "answer": "Rarely",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Never",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 16,
+            "pct": 17.6
+          },
+          {
+            "answer": "Usually",
+            "count": 36,
+            "pct": 39.6
+          },
+          {
+            "answer": "Sometimes",
+            "count": 25,
+            "pct": 27.5
+          },
+          {
+            "answer": "Rarely",
+            "count": 9,
+            "pct": 9.9
+          },
+          {
+            "answer": "Never",
+            "count": 5,
+            "pct": 5.5
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 25,
+            "pct": 17.6
+          },
+          {
+            "answer": "Usually",
+            "count": 50,
+            "pct": 35.2
+          },
+          {
+            "answer": "Sometimes",
+            "count": 35,
+            "pct": 24.6
+          },
+          {
+            "answer": "Rarely",
+            "count": 11,
+            "pct": 7.7
+          },
+          {
+            "answer": "Never",
+            "count": 21,
+            "pct": 14.8
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 14,
+            "pct": 17.9
+          },
+          {
+            "answer": "Usually",
+            "count": 28,
+            "pct": 35.9
+          },
+          {
+            "answer": "Sometimes",
+            "count": 21,
+            "pct": 26.9
+          },
+          {
+            "answer": "Rarely",
+            "count": 7,
+            "pct": 9
+          },
+          {
+            "answer": "Never",
+            "count": 8,
+            "pct": 10.3
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 11,
+            "pct": 19.6
+          },
+          {
+            "answer": "Usually",
+            "count": 23,
+            "pct": 41.1
+          },
+          {
+            "answer": "Sometimes",
+            "count": 15,
+            "pct": 26.8
+          },
+          {
+            "answer": "Rarely",
+            "count": 5,
+            "pct": 8.9
+          },
+          {
+            "answer": "Never",
+            "count": 2,
+            "pct": 3.6
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 25,
+            "pct": 21
+          },
+          {
+            "answer": "Usually",
+            "count": 40,
+            "pct": 33.6
+          },
+          {
+            "answer": "Sometimes",
+            "count": 27,
+            "pct": 22.7
+          },
+          {
+            "answer": "Rarely",
+            "count": 11,
+            "pct": 9.2
+          },
+          {
+            "answer": "Never",
+            "count": 16,
+            "pct": 13.4
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "Always",
+            "count": 9,
+            "pct": 15
+          },
+          {
+            "answer": "Usually",
+            "count": 19,
+            "pct": 31.7
+          },
+          {
+            "answer": "Sometimes",
+            "count": 14,
+            "pct": 23.3
+          },
+          {
+            "answer": "Rarely",
+            "count": 8,
+            "pct": 13.3
+          },
+          {
+            "answer": "Never",
+            "count": 10,
+            "pct": 16.7
+          }
+        ]
+      }
+    ]
+  }
+}

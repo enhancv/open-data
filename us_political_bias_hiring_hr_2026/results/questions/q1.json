@@ -1,0 +1,550 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q1",
+  "question_prompt": "Which best describes your role?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 319
+    },
+    "cells": [
+      {
+        "answer": "HR leadership (CHRO, VP or head of HR)",
+        "count": 80,
+        "pct": 25.1
+      },
+      {
+        "answer": "HR business partner or generalist",
+        "count": 78,
+        "pct": 24.5
+      },
+      {
+        "answer": "Talent acquisition or recruiter",
+        "count": 54,
+        "pct": 16.9
+      },
+      {
+        "answer": "Hiring manager outside HR",
+        "count": 62,
+        "pct": 19.4
+      },
+      {
+        "answer": "Other (please specify)",
+        "count": 45,
+        "pct": 14.1
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 39,
+            "pct": 23.8
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 42,
+            "pct": 25.6
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 25,
+            "pct": 15.2
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 25,
+            "pct": 15.2
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 33,
+            "pct": 20.1
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 41,
+            "pct": 27.3
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 34,
+            "pct": 22.7
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 26,
+            "pct": 17.3
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 37,
+            "pct": 24.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 12,
+            "pct": 8
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 13,
+            "pct": 27.7
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 8,
+            "pct": 17
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 6,
+            "pct": 12.8
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 11,
+            "pct": 23.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 9,
+            "pct": 19.1
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 26,
+            "pct": 23.4
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 30,
+            "pct": 27
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 28,
+            "pct": 25.2
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 18,
+            "pct": 16.2
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 9,
+            "pct": 8.1
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 30,
+            "pct": 24.6
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 33,
+            "pct": 27
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 13,
+            "pct": 10.7
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 29,
+            "pct": 23.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 17,
+            "pct": 13.9
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 11,
+            "pct": 32.4
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 5,
+            "pct": 14.7
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 4,
+            "pct": 11.8
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 4,
+            "pct": 11.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 10,
+            "pct": 29.4
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 13,
+            "pct": 27.1
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 17,
+            "pct": 35.4
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 7,
+            "pct": 14.6
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 5,
+            "pct": 10.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 12.5
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 9,
+            "pct": 52.9
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 2,
+            "pct": 11.8
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 4,
+            "pct": 23.5
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 1,
+            "pct": 5.9
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 5,
+            "pct": 41.7
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 4,
+            "pct": 33.3
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 30,
+            "pct": 33
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 23,
+            "pct": 25.3
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 15,
+            "pct": 16.5
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 17,
+            "pct": 18.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 6.6
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 22,
+            "pct": 15.5
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 32,
+            "pct": 22.5
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 23,
+            "pct": 16.2
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 35,
+            "pct": 24.6
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 30,
+            "pct": 21.1
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 21,
+            "pct": 26.9
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 20,
+            "pct": 25.6
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 17,
+            "pct": 21.8
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 12,
+            "pct": 15.4
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 8,
+            "pct": 10.3
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 13,
+            "pct": 23.2
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 14,
+            "pct": 25
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 8,
+            "pct": 14.3
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 15,
+            "pct": 26.8
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 6,
+            "pct": 10.7
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 29,
+            "pct": 24.4
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 24,
+            "pct": 20.2
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 20,
+            "pct": 16.8
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 24,
+            "pct": 20.2
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 22,
+            "pct": 18.5
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "HR leadership (CHRO, VP or head of HR)",
+            "count": 17,
+            "pct": 28.3
+          },
+          {
+            "answer": "HR business partner or generalist",
+            "count": 18,
+            "pct": 30
+          },
+          {
+            "answer": "Talent acquisition or recruiter",
+            "count": 6,
+            "pct": 10
+          },
+          {
+            "answer": "Hiring manager outside HR",
+            "count": 10,
+            "pct": 16.7
+          },
+          {
+            "answer": "Other (please specify)",
+            "count": 9,
+            "pct": 15
+          }
+        ]
+      }
+    ]
+  }
+}

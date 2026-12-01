@@ -1,0 +1,390 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q11",
+  "question_prompt": "Does your organization use AI or automated tools that scan candidates' online presence?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 317
+    },
+    "cells": [
+      {
+        "answer": "Yes",
+        "count": 141,
+        "pct": 44.5
+      },
+      {
+        "answer": "No",
+        "count": 152,
+        "pct": 47.9
+      },
+      {
+        "answer": "Not sure",
+        "count": 24,
+        "pct": 7.6
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 63,
+            "pct": 38.4
+          },
+          {
+            "answer": "No",
+            "count": 88,
+            "pct": 53.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 13,
+            "pct": 7.9
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 76,
+            "pct": 50.7
+          },
+          {
+            "answer": "No",
+            "count": 63,
+            "pct": 42
+          },
+          {
+            "answer": "Not sure",
+            "count": 11,
+            "pct": 7.3
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 18,
+            "pct": 38.3
+          },
+          {
+            "answer": "No",
+            "count": 27,
+            "pct": 57.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 2,
+            "pct": 4.3
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 67,
+            "pct": 60.4
+          },
+          {
+            "answer": "No",
+            "count": 38,
+            "pct": 34.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 5.4
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 44,
+            "pct": 36.1
+          },
+          {
+            "answer": "No",
+            "count": 65,
+            "pct": 53.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 13,
+            "pct": 10.7
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 10,
+            "pct": 29.4
+          },
+          {
+            "answer": "No",
+            "count": 21,
+            "pct": 61.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 8.8
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 18,
+            "pct": 37.5
+          },
+          {
+            "answer": "No",
+            "count": 29,
+            "pct": 60.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 1,
+            "pct": 2.1
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 7,
+            "pct": 41.2
+          },
+          {
+            "answer": "No",
+            "count": 7,
+            "pct": 41.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 17.6
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 3,
+            "pct": 25
+          },
+          {
+            "answer": "No",
+            "count": 9,
+            "pct": 75
+          },
+          {
+            "answer": "Not sure",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 56,
+            "pct": 61.5
+          },
+          {
+            "answer": "No",
+            "count": 31,
+            "pct": 34.1
+          },
+          {
+            "answer": "Not sure",
+            "count": 4,
+            "pct": 4.4
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 53,
+            "pct": 37.3
+          },
+          {
+            "answer": "No",
+            "count": 73,
+            "pct": 51.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 16,
+            "pct": 11.3
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 44,
+            "pct": 56.4
+          },
+          {
+            "answer": "No",
+            "count": 31,
+            "pct": 39.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 3.8
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 18,
+            "pct": 32.1
+          },
+          {
+            "answer": "No",
+            "count": 29,
+            "pct": 51.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 9,
+            "pct": 16.1
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 56,
+            "pct": 47.1
+          },
+          {
+            "answer": "No",
+            "count": 59,
+            "pct": 49.6
+          },
+          {
+            "answer": "Not sure",
+            "count": 4,
+            "pct": 3.4
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "Yes",
+            "count": 20,
+            "pct": 33.3
+          },
+          {
+            "answer": "No",
+            "count": 32,
+            "pct": 53.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 8,
+            "pct": 13.3
+          }
+        ]
+      }
+    ]
+  }
+}

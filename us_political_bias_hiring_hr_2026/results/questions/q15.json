@@ -1,0 +1,470 @@
+{
+  "survey": "us_political_bias_hiring_hr_2026",
+  "id": "Q15",
+  "question_prompt": "Does your organization have a written policy on considering candidates' political views or social media in hiring?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 315
+    },
+    "cells": [
+      {
+        "answer": "Yes, it prohibits considering them",
+        "count": 41,
+        "pct": 13
+      },
+      {
+        "answer": "Yes, it sets limits on what can be considered",
+        "count": 95,
+        "pct": 30.2
+      },
+      {
+        "answer": "No",
+        "count": 149,
+        "pct": 47.3
+      },
+      {
+        "answer": "Not sure",
+        "count": 30,
+        "pct": 9.5
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 164
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 20,
+            "pct": 12.2
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 40,
+            "pct": 24.4
+          },
+          {
+            "answer": "No",
+            "count": 84,
+            "pct": 51.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 20,
+            "pct": 12.2
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 150
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 20,
+            "pct": 13.3
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 55,
+            "pct": 36.7
+          },
+          {
+            "answer": "No",
+            "count": 65,
+            "pct": 43.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 10,
+            "pct": 6.7
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 47
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 9,
+            "pct": 19.1
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 15,
+            "pct": 31.9
+          },
+          {
+            "answer": "No",
+            "count": 17,
+            "pct": 36.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 12.8
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 111
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 15,
+            "pct": 13.5
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 52,
+            "pct": 46.8
+          },
+          {
+            "answer": "No",
+            "count": 39,
+            "pct": 35.1
+          },
+          {
+            "answer": "Not sure",
+            "count": 5,
+            "pct": 4.5
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 122
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 12,
+            "pct": 9.8
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 20,
+            "pct": 16.4
+          },
+          {
+            "answer": "No",
+            "count": 77,
+            "pct": 63.1
+          },
+          {
+            "answer": "Not sure",
+            "count": 13,
+            "pct": 10.7
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 34
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 4,
+            "pct": 11.8
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 8,
+            "pct": 23.5
+          },
+          {
+            "answer": "No",
+            "count": 16,
+            "pct": 47.1
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 17.6
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 48
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 5,
+            "pct": 10.4
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 10,
+            "pct": 20.8
+          },
+          {
+            "answer": "No",
+            "count": 27,
+            "pct": 56.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 12.5
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 17
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 1,
+            "pct": 5.9
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 3,
+            "pct": 17.6
+          },
+          {
+            "answer": "No",
+            "count": 9,
+            "pct": 52.9
+          },
+          {
+            "answer": "Not sure",
+            "count": 4,
+            "pct": 23.5
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 1,
+            "pct": 8.3
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 2,
+            "pct": 16.7
+          },
+          {
+            "answer": "No",
+            "count": 9,
+            "pct": 75
+          },
+          {
+            "answer": "Not sure",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 12,
+            "pct": 13.2
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 32,
+            "pct": 35.2
+          },
+          {
+            "answer": "No",
+            "count": 44,
+            "pct": 48.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 3.3
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 4
+        },
+        "suppressed": true
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 142
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 21,
+            "pct": 14.8
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 47,
+            "pct": 33.1
+          },
+          {
+            "answer": "No",
+            "count": 58,
+            "pct": 40.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 16,
+            "pct": 11.3
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 78
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 13,
+            "pct": 16.7
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 23,
+            "pct": 29.5
+          },
+          {
+            "answer": "No",
+            "count": 37,
+            "pct": 47.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 5,
+            "pct": 6.4
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 56
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 8,
+            "pct": 14.3
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 18,
+            "pct": 32.1
+          },
+          {
+            "answer": "No",
+            "count": 27,
+            "pct": 48.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 5.4
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 119
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 11,
+            "pct": 9.2
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 41,
+            "pct": 34.5
+          },
+          {
+            "answer": "No",
+            "count": 50,
+            "pct": 42
+          },
+          {
+            "answer": "Not sure",
+            "count": 17,
+            "pct": 14.3
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 60
+        },
+        "cells": [
+          {
+            "answer": "Yes, it prohibits considering them",
+            "count": 8,
+            "pct": 13.3
+          },
+          {
+            "answer": "Yes, it sets limits on what can be considered",
+            "count": 12,
+            "pct": 20
+          },
+          {
+            "answer": "No",
+            "count": 35,
+            "pct": 58.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 5,
+            "pct": 8.3
+          }
+        ]
+      }
+    ]
+  }
+}

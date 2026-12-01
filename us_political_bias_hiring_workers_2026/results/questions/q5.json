@@ -1,0 +1,491 @@
+{
+  "survey": "us_political_bias_hiring_workers_2026",
+  "id": "Q5",
+  "question_prompt": "Has an interviewer asked about your political views?",
+  "type": "single",
+  "overall": {
+    "base": {
+      "n": 738
+    },
+    "cells": [
+      {
+        "answer": "Yes, directly",
+        "count": 48,
+        "pct": 6.5
+      },
+      {
+        "answer": "Yes, indirectly",
+        "count": 83,
+        "pct": 11.2
+      },
+      {
+        "answer": "No",
+        "count": 596,
+        "pct": 80.8
+      },
+      {
+        "answer": "Not sure",
+        "count": 11,
+        "pct": 1.5
+      }
+    ]
+  },
+  "crosstabs": {
+    "gender": [
+      {
+        "group": "Female",
+        "base": {
+          "n": 390
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 27,
+            "pct": 6.9
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 40,
+            "pct": 10.3
+          },
+          {
+            "answer": "No",
+            "count": 316,
+            "pct": 81
+          },
+          {
+            "answer": "Not sure",
+            "count": 7,
+            "pct": 1.8
+          }
+        ]
+      },
+      {
+        "group": "Male",
+        "base": {
+          "n": 348
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 21,
+            "pct": 6
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 43,
+            "pct": 12.4
+          },
+          {
+            "answer": "No",
+            "count": 280,
+            "pct": 80.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 4,
+            "pct": 1.1
+          }
+        ]
+      }
+    ],
+    "age_band": [
+      {
+        "group": "18–29",
+        "base": {
+          "n": 89
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 2,
+            "pct": 2.2
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 9,
+            "pct": 10.1
+          },
+          {
+            "answer": "No",
+            "count": 75,
+            "pct": 84.3
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 3.4
+          }
+        ]
+      },
+      {
+        "group": "30–44",
+        "base": {
+          "n": 258
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 29,
+            "pct": 11.2
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 45,
+            "pct": 17.4
+          },
+          {
+            "answer": "No",
+            "count": 181,
+            "pct": 70.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 1.2
+          }
+        ]
+      },
+      {
+        "group": "45–60",
+        "base": {
+          "n": 271
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 17,
+            "pct": 6.3
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 25,
+            "pct": 9.2
+          },
+          {
+            "answer": "No",
+            "count": 226,
+            "pct": 83.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 1.1
+          }
+        ]
+      },
+      {
+        "group": "60+",
+        "base": {
+          "n": 120
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 4,
+            "pct": 3.3
+          },
+          {
+            "answer": "No",
+            "count": 114,
+            "pct": 95
+          },
+          {
+            "answer": "Not sure",
+            "count": 2,
+            "pct": 1.7
+          }
+        ]
+      }
+    ],
+    "household_income": [
+      {
+        "group": "$100,000–$149,999",
+        "base": {
+          "n": 198
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 13,
+            "pct": 6.6
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 32,
+            "pct": 16.2
+          },
+          {
+            "answer": "No",
+            "count": 152,
+            "pct": 76.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 1,
+            "pct": 0.5
+          }
+        ]
+      },
+      {
+        "group": "$150,000–$199,999",
+        "base": {
+          "n": 91
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 20,
+            "pct": 22
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 18,
+            "pct": 19.8
+          },
+          {
+            "answer": "No",
+            "count": 53,
+            "pct": 58.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$200,000+",
+        "base": {
+          "n": 50
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 4,
+            "pct": 8
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 5,
+            "pct": 10
+          },
+          {
+            "answer": "No",
+            "count": 41,
+            "pct": 82
+          },
+          {
+            "answer": "Not sure",
+            "count": 0,
+            "pct": 0
+          }
+        ]
+      },
+      {
+        "group": "$50,000–$99,999",
+        "base": {
+          "n": 246
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 7,
+            "pct": 2.8
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 19,
+            "pct": 7.7
+          },
+          {
+            "answer": "No",
+            "count": 217,
+            "pct": 88.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 1.2
+          }
+        ]
+      },
+      {
+        "group": "Prefer not to say",
+        "base": {
+          "n": 12
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 0,
+            "pct": 0
+          },
+          {
+            "answer": "No",
+            "count": 11,
+            "pct": 91.7
+          },
+          {
+            "answer": "Not sure",
+            "count": 1,
+            "pct": 8.3
+          }
+        ]
+      },
+      {
+        "group": "Under $50,000",
+        "base": {
+          "n": 141
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 4,
+            "pct": 2.8
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 9,
+            "pct": 6.4
+          },
+          {
+            "answer": "No",
+            "count": 122,
+            "pct": 86.5
+          },
+          {
+            "answer": "Not sure",
+            "count": 6,
+            "pct": 4.3
+          }
+        ]
+      }
+    ],
+    "us_region": [
+      {
+        "group": "Midwest",
+        "base": {
+          "n": 129
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 4,
+            "pct": 3.1
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 8,
+            "pct": 6.2
+          },
+          {
+            "answer": "No",
+            "count": 115,
+            "pct": 89.1
+          },
+          {
+            "answer": "Not sure",
+            "count": 2,
+            "pct": 1.6
+          }
+        ]
+      },
+      {
+        "group": "Northeast",
+        "base": {
+          "n": 126
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 10,
+            "pct": 7.9
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 15,
+            "pct": 11.9
+          },
+          {
+            "answer": "No",
+            "count": 98,
+            "pct": 77.8
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 2.4
+          }
+        ]
+      },
+      {
+        "group": "South",
+        "base": {
+          "n": 294
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 27,
+            "pct": 9.2
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 37,
+            "pct": 12.6
+          },
+          {
+            "answer": "No",
+            "count": 227,
+            "pct": 77.2
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 1
+          }
+        ]
+      },
+      {
+        "group": "West",
+        "base": {
+          "n": 177
+        },
+        "cells": [
+          {
+            "answer": "Yes, directly",
+            "count": 4,
+            "pct": 2.3
+          },
+          {
+            "answer": "Yes, indirectly",
+            "count": 17,
+            "pct": 9.6
+          },
+          {
+            "answer": "No",
+            "count": 153,
+            "pct": 86.4
+          },
+          {
+            "answer": "Not sure",
+            "count": 3,
+            "pct": 1.7
+          }
+        ]
+      }
+    ]
+  }
+}
